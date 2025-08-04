@@ -1,0 +1,1715 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial APP - PADEL & TECH</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="PADEL&TECH_files/image001.png">
+    <link rel="stylesheet" href="tutorial-app.css">
+</style>
+</head>
+<body>
+    <button class="back-btn" onclick="window.location.href='index.html'">🠔 <span id="backText">Volver</span></button>
+    
+    <!-- Language Selector -->
+    
+    <div class="tutorial-container">
+        <div class="tutorial-header">
+            <h1 id="mainTitle">Tutorial de la APP</h1>
+            <p id="mainSubtitle">Aprende a usar todas las funciones de PadelTech paso a paso</p>
+        </div>
+
+        <div class="tutorial-content">
+            <div class="mobile-tutorial">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                
+                <div class="tutorial-mobile-frame">
+                    <div class="tutorial-mobile-screen">
+                        <!-- Paso 1: Pantalla inicial con selección de jugadores -->
+                        <div class="tutorial-step active" data-step="1">
+                            <div style="background: linear-gradient(180deg, #1a1a1c 0%, #2d2d30 100%); color: white; padding: 12px; height: 100%; display: flex; flex-direction: column; gap: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+                                <!-- Status Bar -->
+                                <div style="display: flex; justify-content: space-between; align-items: center; padding: 4px 8px; font-size: 8px; color: #fff; font-weight: 500;">
+                                    <div>9:41</div>
+                                    <div style="display: flex; gap: 2px; align-items: center;">
+                                        <div style="width: 8px; height: 4px; background: #fff; border-radius: 1px; opacity: 0.8;"></div>
+                                        <div style="width: 8px; height: 4px; background: #fff; border-radius: 1px; opacity: 0.6;"></div>
+                                        <div style="width: 8px; height: 4px; background: #fff; border-radius: 1px; opacity: 0.4;"></div>
+                                        <div style="width: 12px; height: 6px; border: 1px solid #fff; border-radius: 2px; position: relative;">
+                                            <div style="width: 8px; height: 4px; background: #4caf50; border-radius: 1px;"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- URL Bar -->
+                                <div style="background: linear-gradient(135deg, #f8f9fa, #e9ecef); color: #495057; border-radius: 12px; padding: 6px 12px; font-size: 9px; text-align: center; font-weight: 600; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.2);">
+                                    <div style="display: flex; align-items: center; justify-content: center; gap: 4px;">
+                                        <div style="width: 8px; height: 8px; background: #28a745; border-radius: 50%;"></div>
+                                        www.padelworld.com
+                                    </div>
+                                </div>
+                                
+                                <!-- Header -->
+                                <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px; background: linear-gradient(135deg, #343a40, #495057); border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1);">
+                                    <div style="display: flex; align-items: center; gap: 8px;">
+                                        <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #00c47c, #008a5e); border-radius: 6px; display: flex; align-items: center; justify-content: center;">
+                                            <div style="width: 12px; height: 12px; background: url('icono padel raquetas/raqueta-de-padel.png') center/contain no-repeat;"></div>
+                                        </div>
+                                        <span style="font-size: 11px; font-weight: 700; color: white; letter-spacing: 0.5px;">CENTRO BE OK</span>
+                                    </div>
+                                    <div style="width: 32px; height: 32px; background: linear-gradient(135deg, #fff, #f8f9fa); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 8px; color: #495057; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,0.2); border: 1px solid rgba(0,0,0,0.1);">
+                                        <div style="width: 16px; height: 16px; background: #007bff; border-radius: 2px; display: flex; align-items: center; justify-content: center; color: white; font-size: 6px;">QR</div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Game Info Card -->
+                                <div style="background: linear-gradient(135deg, #00c47c, #00a65a); color: white; padding: 14px; border-radius: 12px; text-align: center; box-shadow: 0 6px 20px rgba(0, 196, 124, 0.4); border: 1px solid rgba(255,255,255,0.2); position: relative; overflow: hidden;">
+                                    <div style="position: absolute; top: -10px; right: -10px; width: 40px; height: 40px; background: rgba(255,255,255,0.1); border-radius: 50%; opacity: 0.3;"></div>
+                                    <div style="display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 6px;">
+                                        <div style="width: 16px; height: 16px; background: rgba(255,255,255,0.9); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                            <div style="width: 8px; height: 8px; background: #00c47c; border-radius: 50%;"></div>
+                                        </div>
+                                        <div style="font-size: 13px; font-weight: 800; letter-spacing: 1px;">PISTA 2</div>
+                                    </div>
+                                    <div style="font-size: 10px; margin-bottom: 4px; opacity: 0.95; font-weight: 600;">Finaliza: 19:03</div>
+                                    <div style="font-size: 8px; opacity: 0.8; font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px;">Selecciona tu posición de saque</div>
+                                </div>
+                                
+                                <!-- Player Selection Grid -->
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; flex-grow: 1;">
+                                    <div style="background: linear-gradient(135deg, #6c757d, #5a6268); color: white; padding: 10px; border-radius: 10px; font-size: 9px; text-align: center; font-weight: 600; box-shadow: 0 3px 12px rgba(108, 117, 125, 0.3); transition: all 0.3s ease; border: 1px solid rgba(255,255,255,0.1); cursor: pointer;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(108, 117, 125, 0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 3px 12px rgba(108, 117, 125, 0.3)'">
+                                        <div style="display: flex; align-items: center; justify-content: center; gap: 6px; margin-bottom: 4px;">
+                                            <div style="width: 10px; height: 10px; background: #6c757d; border-radius: 50%; border: 2px solid #fff;"></div>
+                                            <div style="font-weight: 700; font-size: 8px;">JUGADOR 1</div>
+                                        </div>
+                                        <div style="font-size: 7px; opacity: 0.8; text-transform: uppercase;">Camiseta Gris</div>
+                                    </div>
+                                    
+                                    <div style="background: linear-gradient(135deg, #343a40, #23272b); color: white; padding: 10px; border-radius: 10px; font-size: 9px; text-align: center; font-weight: 600; box-shadow: 0 3px 12px rgba(52, 58, 64, 0.3); transition: all 0.3s ease; border: 1px solid rgba(255,255,255,0.1); cursor: pointer;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(52, 58, 64, 0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 3px 12px rgba(52, 58, 64, 0.3)'">
+                                        <div style="display: flex; align-items: center; justify-content: center; gap: 6px; margin-bottom: 4px;">
+                                            <div style="width: 10px; height: 10px; background: #000; border-radius: 50%; border: 2px solid #fff;"></div>
+                                            <div style="font-weight: 700; font-size: 8px;">JUGADOR 2</div>
+                                        </div>
+                                        <div style="font-size: 7px; opacity: 0.8; text-transform: uppercase;">Camiseta Negra</div>
+                                    </div>
+                                    
+                                    <div style="background: linear-gradient(135deg, #007bff, #0056b3); color: white; padding: 10px; border-radius: 10px; font-size: 9px; text-align: center; font-weight: 600; box-shadow: 0 3px 12px rgba(0, 123, 255, 0.3); transition: all 0.3s ease; border: 1px solid rgba(255,255,255,0.1); cursor: pointer;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(0, 123, 255, 0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 3px 12px rgba(0, 123, 255, 0.3)'">
+                                        <div style="display: flex; align-items: center; justify-content: center; gap: 6px; margin-bottom: 4px;">
+                                            <div style="width: 10px; height: 10px; background: #007bff; border-radius: 50%; border: 2px solid #fff;"></div>
+                                            <div style="font-weight: 700; font-size: 8px;">JUGADOR 3</div>
+                                        </div>
+                                        <div style="font-size: 7px; opacity: 0.8; text-transform: uppercase;">Camiseta Azul</div>
+                                    </div>
+                                    
+                                    <div style="background: linear-gradient(135deg, #28a745, #1e7e34); color: white; padding: 10px; border-radius: 10px; font-size: 9px; text-align: center; font-weight: 600; box-shadow: 0 3px 12px rgba(40, 167, 69, 0.3); transition: all 0.3s ease; border: 1px solid rgba(255,255,255,0.1); cursor: pointer;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(40, 167, 69, 0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 3px 12px rgba(40, 167, 69, 0.3)'">
+                                        <div style="display: flex; align-items: center; justify-content: center; gap: 6px; margin-bottom: 4px;">
+                                            <div style="width: 10px; height: 10px; background: #28a745; border-radius: 50%; border: 2px solid #fff;"></div>
+                                            <div style="font-weight: 700; font-size: 8px;">JUGADOR 4</div>
+                                        </div>
+                                        <div style="font-size: 7px; opacity: 0.8; text-transform: uppercase;">Camiseta Verde</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Paso 2: Estadísticas del jugador -->
+                        <div class="tutorial-step" data-step="2">
+                            <div style="background: linear-gradient(180deg, #1a1a1c 0%, #2d2d30 100%); color: white; padding: 12px; height: 100%; display: flex; flex-direction: column; gap: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+                                <!-- Status Bar -->
+                                <div style="display: flex; justify-content: space-between; align-items: center; padding: 4px 8px; font-size: 8px; color: #fff; font-weight: 500;">
+                                    <div>9:42</div>
+                                    <div style="display: flex; gap: 2px; align-items: center;">
+                                        <div style="width: 8px; height: 4px; background: #fff; border-radius: 1px; opacity: 0.8;"></div>
+                                        <div style="width: 8px; height: 4px; background: #fff; border-radius: 1px; opacity: 0.6;"></div>
+                                        <div style="width: 8px; height: 4px; background: #fff; border-radius: 1px; opacity: 0.4;"></div>
+                                        <div style="width: 12px; height: 6px; border: 1px solid #fff; border-radius: 2px; position: relative;">
+                                            <div style="width: 8px; height: 4px; background: #4caf50; border-radius: 1px;"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- URL Bar -->
+                                <div style="background: linear-gradient(135deg, #f8f9fa, #e9ecef); color: #495057; border-radius: 12px; padding: 6px 12px; font-size: 9px; text-align: center; font-weight: 600; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.2);">
+                                    <div style="display: flex; align-items: center; justify-content: center; gap: 4px;">
+                                        <div style="width: 8px; height: 8px; background: #28a745; border-radius: 50%;"></div>
+                                        www.padelworld.com
+                                    </div>
+                                </div>
+                                
+                                <!-- Header -->
+                                <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px; background: linear-gradient(135deg, #343a40, #495057); border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1);">
+                                    <div style="display: flex; align-items: center; gap: 8px;">
+                                        <div style="width: 20px; height: 20px; background: linear-gradient(135deg, #00c47c, #008a5e); border-radius: 5px; display: flex; align-items: center; justify-content: center;">
+                                            <div style="width: 10px; height: 10px; background: url('icono padel raquetas/raqueta-de-padel.png') center/contain no-repeat;"></div>
+                                        </div>
+                                        <span style="font-size: 10px; font-weight: 700; color: white; letter-spacing: 0.5px;">CENTRO BE OK</span>
+                                    </div>
+                                    <div style="width: 28px; height: 28px; background: linear-gradient(135deg, #fff, #f8f9fa); border-radius: 7px; display: flex; align-items: center; justify-content: center; font-size: 7px; color: #495057; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
+                                        QR
+                                    </div>
+                                </div>
+                                
+                                <!-- Game Status -->
+                                <div style="background: linear-gradient(135deg, #00c47c, #00a65a); color: white; padding: 12px; border-radius: 12px; text-align: center; box-shadow: 0 4px 16px rgba(0, 196, 124, 0.4); border: 1px solid rgba(255,255,255,0.2);">
+                                    <div style="font-size: 12px; font-weight: 800; margin-bottom: 4px; letter-spacing: 1px;">PISTA 2</div>
+                                    <div style="font-size: 9px; opacity: 0.9; font-weight: 600;">Finaliza: 19:03</div>
+                                </div>
+                                
+                                <!-- Selected Player -->
+                                <div style="background: linear-gradient(135deg, #ffc107, #ff8c00); color: #000; padding: 8px; border-radius: 10px; font-size: 9px; text-align: center; font-weight: 700; box-shadow: 0 3px 12px rgba(255, 193, 7, 0.4); border: 1px solid rgba(255,255,255,0.3);">
+                                    <div style="display: flex; align-items: center; justify-content: center; gap: 6px;">
+                                        <div style="width: 8px; height: 8px; background: #000; border-radius: 50%; border: 1px solid #fff;"></div>
+                                        JUGADOR 2 - CAMISETA NEGRA
+                                    </div>
+                                </div>
+                                
+                                <!-- Stats Dashboard -->
+                                <div style="background: linear-gradient(135deg, #2c3e50, #34495e); color: white; padding: 12px; border-radius: 12px; font-size: 8px; box-shadow: 0 4px 16px rgba(44, 62, 80, 0.4); border: 1px solid rgba(255,255,255,0.1);">
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 6px;">
+                                        <span style="color: #00c47c; font-weight: 700; font-size: 9px;">RITMO</span>
+                                        <span style="color: #ffc107; font-weight: 700; font-size: 9px;">GOLPES</span>
+                                        <span style="color: #17a2b8; font-weight: 700; font-size: 9px;">CONSEJOS</span>
+                                    </div>
+                                    
+                                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px;">
+                                        <div style="background: rgba(0, 196, 124, 0.1); padding: 6px; border-radius: 6px; border-left: 3px solid #00c47c;">
+                                            <div style="font-size: 7px; color: #00c47c; font-weight: 600; margin-bottom: 2px;">DISTANCIA</div>
+                                            <div style="font-size: 9px; font-weight: 700;">900 m</div>
+                                        </div>
+                                        <div style="background: rgba(255, 193, 7, 0.1); padding: 6px; border-radius: 6px; border-left: 3px solid #ffc107;">
+                                            <div style="font-size: 7px; color: #ffc107; font-weight: 600; margin-bottom: 2px;">GOLPES</div>
+                                            <div style="font-size: 9px; font-weight: 700;">130</div>
+                                        </div>
+                                        <div style="background: rgba(40, 167, 69, 0.1); padding: 6px; border-radius: 6px; border-left: 3px solid #28a745;">
+                                            <div style="font-size: 7px; color: #28a745; font-weight: 600; margin-bottom: 2px;">GOLPES DENTRO</div>
+                                            <div style="font-size: 9px; font-weight: 700;">90</div>
+                                        </div>
+                                        <div style="background: rgba(23, 162, 184, 0.1); padding: 6px; border-radius: 6px; border-left: 3px solid #17a2b8;">
+                                            <div style="font-size: 7px; color: #17a2b8; font-weight: 600; margin-bottom: 2px;">VOLEAS</div>
+                                            <div style="font-size: 9px; font-weight: 700;">40</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div style="background: rgba(220, 53, 69, 0.1); padding: 8px; border-radius: 8px; text-align: center; border: 1px solid rgba(220, 53, 69, 0.3);">
+                                        <div style="font-size: 7px; color: #dc3545; font-weight: 600; margin-bottom: 2px;">VELOCIDAD MEDIA</div>
+                                        <div style="font-size: 10px; font-weight: 800; color: #dc3545;">70 km/h</div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Calories Highlight -->
+                                <div style="background: linear-gradient(135deg, #ff6b35, #ff8c42); color: white; padding: 10px; border-radius: 12px; text-align: center; box-shadow: 0 4px 16px rgba(255, 107, 53, 0.4); border: 1px solid rgba(255,255,255,0.2);">
+                                    <div style="font-size: 8px; font-weight: 600; margin-bottom: 4px; opacity: 0.9;">CALORÍAS QUEMADAS</div>
+                                    <div style="font-size: 16px; font-weight: 900; letter-spacing: 1px;">460</div>
+                                </div>
+                                
+                                <!-- Action Bar -->
+                                <div style="display: flex; align-items: center; justify-content: space-between; padding: 8px 12px; background: linear-gradient(135deg, #495057, #6c757d); border-radius: 12px; box-shadow: 0 3px 12px rgba(73, 80, 87, 0.3); border: 1px solid rgba(255,255,255,0.1);">
+                                    <div style="display: flex; align-items: center; gap: 6px;">
+                                        <div style="font-size: 10px;">💡</div>
+                                        <span style="font-size: 8px; font-weight: 600;">Guarda tus datos</span>
+                                    </div>
+                                    <div style="display: flex; gap: 4px;">
+                                        <div style="width: 16px; height: 16px; background: linear-gradient(135deg, #28a745, #20c997); border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 8px; box-shadow: 0 2px 6px rgba(40, 167, 69, 0.3);">🏃</div>
+                                        <div style="width: 16px; height: 16px; background: linear-gradient(135deg, #007bff, #0056b3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 8px; box-shadow: 0 2px 6px rgba(0, 123, 255, 0.3);">▶</div>
+                                        <div style="width: 16px; height: 16px; background: linear-gradient(135deg, #6c757d, #5a6268); border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 8px; box-shadow: 0 2px 6px rgba(108, 117, 125, 0.3);">🔄</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paso 3: Registro de usuario -->
+                        <div class="tutorial-step" data-step="3">
+                            <div style="background: linear-gradient(180deg, #1a1a1c 0%, #2d2d30 100%); color: white; padding: 12px; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 16px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+                                <!-- Status Bar -->
+                                <div style="position: absolute; top: 12px; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; padding: 4px 16px; font-size: 8px; color: #fff; font-weight: 500;">
+                                    <div>9:43</div>
+                                    <div style="display: flex; gap: 2px; align-items: center;">
+                                        <div style="width: 8px; height: 4px; background: #fff; border-radius: 1px; opacity: 0.8;"></div>
+                                        <div style="width: 8px; height: 4px; background: #fff; border-radius: 1px; opacity: 0.6;"></div>
+                                        <div style="width: 8px; height: 4px; background: #fff; border-radius: 1px; opacity: 0.4;"></div>
+                                        <div style="width: 12px; height: 6px; border: 1px solid #fff; border-radius: 2px; position: relative;">
+                                            <div style="width: 8px; height: 4px; background: #4caf50; border-radius: 1px;"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- App Logo -->
+                                <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #00c47c, #008a5e); border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 24px; color: white; box-shadow: 0 8px 32px rgba(0, 196, 124, 0.4); border: 2px solid rgba(255,255,255,0.2); margin-top: 20px;">
+                                    <div style="width: 32px; height: 32px; background: rgba(255,255,255,0.2); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Removed 🏓 icon -->
+                                    </div>
+                                </div>
+                                
+                                <!-- Title -->
+                                <div style="text-align: center; margin: 12px 0;">
+                                    <div style="font-size: 16px; font-weight: 800; margin-bottom: 4px; letter-spacing: 0.5px;">PADEL TECH</div>
+                                    <div style="font-size: 10px; color: #adb5bd; font-weight: 500; text-transform: uppercase; letter-spacing: 1px;">Registro de Usuario</div>
+                                </div>
+                                
+                                <!-- Social Login Options -->
+                                <div style="display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 180px;">
+                                    <!-- Facebook -->
+                                    <div style="width: 100%; height: 40px; background: linear-gradient(135deg, #1877F2, #166fe5); border-radius: 12px; display: flex; align-items: center; justify-content: center; gap: 8px; color: white; font-size: 10px; font-weight: 600; box-shadow: 0 4px 16px rgba(24, 119, 242, 0.3); cursor: pointer; transition: all 0.3s ease; border: 1px solid rgba(255,255,255,0.1);" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(24, 119, 242, 0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 16px rgba(24, 119, 242, 0.3)'">
+                                        <div style="width: 16px; height: 16px; background: rgba(255,255,255,0.9); border-radius: 4px; display: flex; align-items: center; justify-content: center; color: #1877F2; font-weight: 800; font-size: 10px;">f</div>
+                                        <span>Continuar con Facebook</span>
+                                    </div>
+                                    
+                                    <!-- Instagram -->
+                                    <div style="width: 100%; height: 40px; background: linear-gradient(135deg, #E4405F, #C13584, #833AB4); border-radius: 12px; display: flex; align-items: center; justify-content: center; gap: 8px; color: white; font-size: 10px; font-weight: 600; box-shadow: 0 4px 16px rgba(228, 64, 95, 0.3); cursor: pointer; transition: all 0.3s ease; border: 1px solid rgba(255,255,255,0.1);" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(228, 64, 95, 0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 16px rgba(228, 64, 95, 0.3)'">
+                                        <div style="width: 16px; height: 16px; background: rgba(255,255,255,0.9); border-radius: 4px; display: flex; align-items: center; justify-content: center; color: #E4405F; font-weight: 800; font-size: 8px;">📷</div>
+                                        <span>Continuar con Instagram</span>
+                                    </div>
+                                    
+                                    <!-- Email -->
+                                    <div style="width: 100%; height: 40px; background: linear-gradient(135deg, #495057, #6c757d); border-radius: 12px; display: flex; align-items: center; justify-content: center; gap: 8px; color: white; font-size: 10px; font-weight: 600; box-shadow: 0 4px 16px rgba(73, 80, 87, 0.3); cursor: pointer; transition: all 0.3s ease; border: 1px solid rgba(255,255,255,0.1);" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(73, 80, 87, 0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 16px rgba(73, 80, 87, 0.3)'">
+                                        <div style="width: 16px; height: 16px; background: rgba(255,255,255,0.9); border-radius: 4px; display: flex; align-items: center; justify-content: center; color: #495057; font-weight: 800; font-size: 8px;">✉</div>
+                                        <span>Continuar con Email</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Terms and Privacy -->
+                                <div style="text-align: center; margin-top: 16px; max-width: 160px;">
+                                    <div style="font-size: 7px; color: #6c757d; line-height: 1.4;">Al registrarte, aceptas nuestros</div>
+                                    <div style="font-size: 7px; color: #00c47c; font-weight: 600;">Términos de Servicio y Política de Privacidad</div>
+                                </div>
+                                
+                                <!-- Background Elements -->
+                                <div style="position: absolute; bottom: 20px; right: 20px; width: 40px; height: 40px; background: rgba(0, 196, 124, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; opacity: 0.3;">
+                                    <!-- Removed 🏓 icon -->
+                                </div>
+                                <div style="position: absolute; top: 60px; left: 15px; width: 24px; height: 24px; background: rgba(255, 255, 255, 0.05); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; opacity: 0.5;">
+                                    👤
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paso 4: Localización de centros -->
+                        <div class="tutorial-step" data-step="4">
+                            <div style="background: linear-gradient(180deg, #1a1a1c 0%, #2d2d30 100%); color: white; padding: 12px; height: 100%; display: flex; flex-direction: column; gap: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+                                <!-- Status Bar -->
+                                <div style="display: flex; justify-content: space-between; align-items: center; padding: 4px 8px; font-size: 8px; color: #fff; font-weight: 500;">
+                                    <div>9:44</div>
+                                    <div style="display: flex; gap: 2px; align-items: center;">
+                                        <div style="width: 8px; height: 4px; background: #fff; border-radius: 1px; opacity: 0.8;"></div>
+                                        <div style="width: 8px; height: 4px; background: #fff; border-radius: 1px; opacity: 0.6;"></div>
+                                        <div style="width: 8px; height: 4px; background: #fff; border-radius: 1px; opacity: 0.4;"></div>
+                                        <div style="width: 12px; height: 6px; border: 1px solid #fff; border-radius: 2px; position: relative;">
+                                            <div style="width: 6px; height: 4px; background: #ffc107; border-radius: 1px;"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- User Profile Header -->
+                                <div style="display: flex; align-items: center; gap: 10px; padding: 10px; background: linear-gradient(135deg, #343a40, #495057); border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1);">
+                                    <div style="width: 32px; height: 32px; background: linear-gradient(135deg, #00c47c, #008a5e); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px; font-weight: 700; box-shadow: 0 3px 12px rgba(0, 196, 124, 0.3);">
+                                        LM
+                                    </div>
+                                    <div>
+                                        <div style="font-size: 11px; font-weight: 700; color: white;">Luis Miguel G.</div>
+                                        <div style="font-size: 8px; color: #6c757d; font-weight: 500;">Usuario Premium</div>
+                                    </div>
+                                    <div style="margin-left: auto; width: 16px; height: 16px; background: rgba(0, 196, 124, 0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                        <div style="width: 6px; height: 6px; background: #00c47c; border-radius: 50%;"></div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Title Section -->
+                                <div style="text-align: center; margin: 8px 0;">
+                                    <div style="font-size: 13px; font-weight: 800; margin-bottom: 4px; background: linear-gradient(135deg, #00c47c, #008a5e); -webkit-background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: 0.5px;">CENTROS PADELTECH</div>
+                                    <div style="font-size: 9px; color: #adb5bd; font-weight: 500;">Encuentra centros cerca de ti</div>
+                                </div>
+                                
+                                <!-- Map Container -->
+                                <div style="position: relative; background: linear-gradient(135deg, #f8f9fa, #e9ecef); height: 140px; border-radius: 12px; overflow: hidden; box-shadow: inset 0 2px 8px rgba(0,0,0,0.1); border: 2px solid rgba(0, 196, 124, 0.2);">
+                                    <!-- Map Grid Pattern -->
+                                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-image: radial-gradient(circle at 1px 1px, rgba(108, 117, 125, 0.3) 1px, transparent 0); background-size: 12px 12px;"></div>
+                                    
+                                    <!-- Location Markers -->
+                                    <div style="position: absolute; top: 25px; left: 25px; width: 24px; height: 24px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50% 50% 50% 0; transform: rotate(-45deg); display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 12px rgba(220, 53, 69, 0.4); animation: pulse 2s infinite;">
+                                        <div style="transform: rotate(45deg); color: white; font-size: 10px; font-weight: 700;"></div>
+                                    </div>
+                                    
+                                    <div style="position: absolute; top: 45px; right: 35px; width: 20px; height: 20px; background: linear-gradient(135deg, #28a745, #20c997); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 8px; font-weight: 700; box-shadow: 0 2px 8px rgba(40, 167, 69, 0.4);">✓</div>
+                                    
+                                    <div style="position: absolute; bottom: 35px; left: 50px; width: 24px; height: 24px; background: linear-gradient(135deg, #007bff, #0056b3); border-radius: 50% 50% 50% 0; transform: rotate(-45deg); display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 12px rgba(0, 123, 255, 0.4);">
+                                        <div style="transform: rotate(45deg); color: white; font-size: 10px; font-weight: 700;"></div>
+                                    </div>
+                                    
+                                    <!-- User Location -->
+                                    <div style="position: absolute; top: 70px; left: 70px; width: 16px; height: 16px; background: linear-gradient(135deg, #ffc107, #ff8c00); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 8px; box-shadow: 0 0 0 4px rgba(255, 193, 7, 0.3), 0 2px 8px rgba(255, 193, 7, 0.4);">•</div>
+                                    
+                                    <!-- Roads/Lines -->
+                                    <div style="position: absolute; top: 60px; left: 0; width: 100%; height: 2px; background: linear-gradient(90deg, transparent 0%, rgba(108, 117, 125, 0.3) 20%, rgba(108, 117, 125, 0.3) 80%, transparent 100%);"></div>
+                                    <div style="position: absolute; top: 0; left: 80px; width: 2px; height: 100%; background: linear-gradient(180deg, transparent 0%, rgba(108, 117, 125, 0.3) 20%, rgba(108, 117, 125, 0.3) 80%, transparent 100%);"></div>
+                                </div>
+                                
+                                <!-- Centers List -->
+                                <div style="background: linear-gradient(135deg, #343a40, #495057); padding: 12px; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1);">
+                                    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid rgba(255,255,255,0.1);">
+                                        <div style="display: flex; align-items: center; gap: 6px;">
+                                            <div style="width: 16px; height: 16px; background: linear-gradient(135deg, #00c47c, #008a5e); border-radius: 4px; display: flex; align-items: center; justify-content: center; color: white; font-size: 8px;"></div>
+                                            <span style="font-size: 10px; font-weight: 700; color: white;">Padel BE OK</span>
+                                        </div>
+                                        <div style="display: flex; align-items: center; gap: 4px;">
+                                            <div style="width: 4px; height: 4px; background: #28a745; border-radius: 50%;"></div>
+                                            <span style="font-size: 8px; color: #28a745; font-weight: 600;">50m</span>
+                                        </div>
+                                    </div>
+                                    <div style="display: flex; align-items: center; justify-content: space-between;">
+                                        <div style="display: flex; align-items: center; gap: 6px;">
+                                            <div style="width: 16px; height: 16px; background: linear-gradient(135deg, #6c757d, #5a6268); border-radius: 4px; display: flex; align-items: center; justify-content: center; color: white; font-size: 8px;"></div>
+                                            <span style="font-size: 10px; font-weight: 600; color: #adb5bd;">Padel CENTER</span>
+                                        </div>
+                                        <div style="display: flex; align-items: center; gap: 4px;">
+                                            <div style="width: 4px; height: 4px; background: #ffc107; border-radius: 50%;"></div>
+                                            <span style="font-size: 8px; color: #ffc107; font-weight: 600;">5.6km</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Location Services -->
+                                <div style="display: flex; align-items: center; justify-content: center; gap: 6px; padding: 8px; background: rgba(0, 196, 124, 0.1); border-radius: 8px; border: 1px solid rgba(0, 196, 124, 0.2);">
+                                    <div style="width: 12px; height: 12px; background: #00c47c; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 6px;">•</div>
+                                    <span style="font-size: 8px; color: #00c47c; font-weight: 600;">Servicios de ubicación activos</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paso 5: Selección de pista y hora -->
+                        <div class="tutorial-step" data-step="5">
+                            <div style="background: linear-gradient(135deg, #4a4a4a, #3a3a3a); color: white; padding: 15px; height: 100%; display: flex; flex-direction: column; gap: 15px;">
+                                <div style="display: flex; align-items: center; gap: 10px; padding: 15px; background: linear-gradient(135deg, #5a5a5a, #4a4a4a); border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.2);">
+                                    <div style="width: 45px; height: 45px; background: linear-gradient(135deg, #666, #555); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 18px;">👤</div>
+                                    <span style="font-size: 16px; font-weight: bold;">Luis Miguel G.</span>
+                                </div>
+                                <div style="background: linear-gradient(135deg, #333, #2a2a2a); padding: 20px; border-radius: 15px; text-align: center; box-shadow: 0 8px 25px rgba(0,0,0,0.3);">
+                                    <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 10px;">
+                                        <img src="icono padel raquetas/raqueta-de-padel.png" style="width: 25px; height: 25px;" alt="Pádel">
+                                        <div style="font-size: 18px; font-weight: bold;">Padel BE OK</div>
+                                    </div>
+                                </div>
+                                <div style="text-align: center; margin: 10px 0;">
+                                    <div style="color: #7cb342; font-size: 16px; font-weight: bold; margin-bottom: 15px;">selecciona pista y hora</div>
+                                    <div style="display: flex; align-items: center; justify-content: center; gap: 15px; margin: 15px 0; background: linear-gradient(135deg, #333, #2a2a2a); padding: 15px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.2);">
+                                        <div style="background: linear-gradient(135deg, #7cb342, #689f38); color: white; width: 35px; height: 35px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 18px; cursor: pointer; transition: all 0.3s ease;">◀</div>
+                                        <div style="display: flex; align-items: center; gap: 8px;">
+                                            <img src="icono padel raquetas/calendario.png" style="width: 20px; height: 20px;" alt="Calendario">
+                                            <span style="font-size: 14px; font-weight: 600;">21/01/2025</span>
+                                        </div>
+                                        <div style="background: linear-gradient(135deg, #7cb342, #689f38); color: white; width: 35px; height: 35px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 18px; cursor: pointer; transition: all 0.3s ease;">▶</div>
+                                    </div>
+                                </div>
+                                <div style="background: linear-gradient(135deg, #333, #2a2a2a); padding: 20px; border-radius: 15px; box-shadow: 0 8px 25px rgba(0,0,0,0.3);">
+                                    <div style="margin-bottom: 10px; padding: 12px; background: linear-gradient(135deg, #555, #444); border-radius: 10px; text-align: center; font-size: 13px; font-weight: 500; border: 2px solid rgba(124, 179, 66, 0.2); transition: all 0.3s ease;">
+                                        <div style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                                            <img src="icono padel raquetas/pelota-de-padel.png" style="width: 16px; height: 16px;" alt="Pelota">
+                                            <span>pista 1 - 16:00 17:30 19:00</span>
+                                        </div>
+                                    </div>
+                                    <div style="margin-bottom: 10px; padding: 12px; background: linear-gradient(135deg, #555, #444); border-radius: 10px; text-align: center; font-size: 13px; font-weight: 500; border: 2px solid rgba(124, 179, 66, 0.2); transition: all 0.3s ease;">
+                                        <div style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                                            <img src="icono padel raquetas/pelota-de-padel.png" style="width: 16px; height: 16px;" alt="Pelota">
+                                            <span>pista 2 - 16:00 17:30 19:00</span>
+                                        </div>
+                                    </div>
+                                    <div style="margin-bottom: 10px; padding: 12px; background: linear-gradient(135deg, #555, #444); border-radius: 10px; text-align: center; font-size: 13px; font-weight: 500; border: 2px solid rgba(124, 179, 66, 0.2); transition: all 0.3s ease;">
+                                        <div style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                                            <img src="icono padel raquetas/pelota-de-padel.png" style="width: 16px; height: 16px;" alt="Pelota">
+                                            <span>pista 3 - 16:00 17:30 19:00</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="position: absolute; bottom: 60px; width: 100%; display: flex; align-items: center; justify-content: center;">
+                                    <img src="icono padel raquetas/tenis.png" style="width: 50px; height: 50px; opacity: 0.2;" alt="Tenis">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paso 6: Configuración de jugadores -->
+                        <div class="tutorial-step" data-step="6">
+                            <div class="mobile-step-layout" style="background: linear-gradient(135deg, var(--negro-azulado) 0%, var(--gris-grafito) 100%); font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+                                
+                                <!-- Efecto de fondo radial -->
+                                <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(circle at center, rgba(0, 196, 124, 0.08) 0%, transparent 70%); pointer-events: none;"></div>
+                                
+                                <!-- Mobile Header -->
+                                <div class="mobile-header">
+                                    <div style="display: flex; align-items: center; gap: 10px;">
+                                        <div class="user-avatar" style="width: 40px; height: 40px; font-size: 16px;">👤</div>
+                                        <span class="gradient-text" style="font-size: 16px;">Luis Miguel G.</span>
+                                    </div>
+                                </div>
+
+                                <!-- Mobile Content -->
+                                <div class="mobile-content">
+                                    <!-- Club Info Card -->
+                                    <div class="highlight-card" style="margin: 0.5rem 0; padding: 1rem;">
+                                        <h3 style="font-size: 18px; margin: 0;">Padel BE OK</h3>
+                                    </div>
+
+                                    <!-- Reservation Details -->
+                                    <div class="summary-card" style="padding: 1rem; text-align: center;">
+                                        <div class="status-badge success" style="margin-bottom: 0.5rem;">RESERVADO</div>
+                                        <p style="font-size: 14px; color: var(--blanco-suave); margin: 0;">pista 1 - 16:00 - 17:30</p>
+                                    </div>
+
+                                    <!-- Players Grid -->
+                                    <div class="opportunity-grid" style="grid-template-columns: 1fr; gap: 0.5rem; margin: 1rem 0;">
+                                        <div class="opportunity-item" style="padding: 1rem; position: relative;">
+                                            <h4 style="font-size: 13px; margin: 0; color: var(--verde-padel);">jugador 1</h4>
+                                            <p style="font-size: 11px; margin: 0.3rem 0 0 0; color: var(--gris-claro);">camiseta gris</p>
+                                            <div style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); width: 20px; height: 3px; background: var(--gris-claro); border-radius: 2px; cursor: pointer; transition: all 0.3s ease;"></div>
+                                        </div>
+                                        
+                                        <div class="opportunity-item" style="padding: 1rem; position: relative;">
+                                            <h4 style="font-size: 13px; margin: 0; color: var(--verde-padel);">jugador 2</h4>
+                                            <p style="font-size: 11px; margin: 0.3rem 0 0 0; color: var(--gris-claro);">camiseta negra</p>
+                                            <div style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); width: 20px; height: 3px; background: var(--gris-claro); border-radius: 2px; cursor: pointer; transition: all 0.3s ease;"></div>
+                                        </div>
+                                        
+                                        <div class="opportunity-item" style="padding: 1rem; position: relative;">
+                                            <h4 style="font-size: 13px; margin: 0; color: var(--verde-padel);">jugador 3</h4>
+                                            <p style="font-size: 11px; margin: 0.3rem 0 0 0; color: var(--gris-claro);">camiseta azul</p>
+                                            <div style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); width: 20px; height: 3px; background: var(--gris-claro); border-radius: 2px; cursor: pointer; transition: all 0.3s ease;"></div>
+                                        </div>
+                                        
+                                        <div class="opportunity-item" style="padding: 1rem; position: relative;">
+                                            <h4 style="font-size: 13px; margin: 0; color: var(--verde-padel);">jugador 4</h4>
+                                            <p style="font-size: 11px; margin: 0.3rem 0 0 0; color: var(--gris-claro);">camiseta verde</p>
+                                            <div style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); width: 20px; height: 3px; background: var(--gris-claro); border-radius: 2px; cursor: pointer; transition: all 0.3s ease;"></div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Players Stats -->
+                                    <div class="stats-grid" style="grid-template-columns: repeat(2, 1fr); gap: 0.5rem;">
+                                        <div class="stat-card" style="padding: 1rem;">
+                                            <h3 style="font-size: 1.5rem; margin-bottom: 0.3rem;">4</h3>
+                                            <p style="font-size: 10px; margin: 0;">JUGADORES</p>
+                                        </div>
+                                        <div class="stat-card" style="padding: 1rem;">
+                                            <h3 style="font-size: 1.5rem; margin-bottom: 0.3rem;">90'</h3>
+                                            <p style="font-size: 10px; margin: 0;">DURACIÓN</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Mobile Footer -->
+                                <div class="mobile-footer" style="text-align: center;">
+                                    <div style="color: var(--verde-padel); font-size: 40px; opacity: 0.4; text-shadow: 0 0 15px rgba(0, 196, 124, 0.3); animation: pulse-gentle 3s infinite;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paso 7: Guardar datos -->
+                        <div class="tutorial-step" data-step="7">
+                            <div class="mobile-step-layout" style="background: linear-gradient(135deg, var(--negro-azulado) 0%, var(--gris-grafito) 100%); font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+                                
+                                <!-- Efecto de fondo radial -->
+                                <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(circle at center, rgba(0, 196, 124, 0.08) 0%, transparent 70%); pointer-events: none;"></div>
+                                
+                                <!-- Mobile Header -->
+                                <div class="mobile-header">
+                                    <div style="display: flex; align-items: center; gap: 10px;">
+                                        <div class="user-avatar" style="width: 40px; height: 40px; font-size: 16px;">👤</div>
+                                        <span class="gradient-text" style="font-size: 16px;">Luis Miguel G.</span>
+                                    </div>
+                                </div>
+
+                                <!-- Mobile Content -->
+                                <div class="mobile-content">
+                                    <!-- Club Info Card -->
+                                    <div class="highlight-card" style="margin: 0.5rem 0; padding: 1rem;">
+                                        <h3 style="font-size: 18px; margin: 0;">Padel BE OK</h3>
+                                    </div>
+
+                                    <!-- Reservation Details -->
+                                    <div class="summary-card" style="padding: 1rem; text-align: center;">
+                                        <div class="status-badge success" style="margin-bottom: 0.5rem;">ACTIVO</div>
+                                        <p style="font-size: 14px; color: var(--blanco-suave); margin: 0;">pista 1 - 16:00 - 17:30</p>
+                                    </div>
+
+                                    <!-- Selected Player -->
+                                    <div class="phase-card" style="margin: 1.5rem 0; padding: 1.5rem; text-align: center;">
+                                        <h3 style="font-size: 13px; color: var(--verde-padel); margin-bottom: 0.5rem;">JUGADOR SELECCIONADO</h3>
+                                        <div class="advantage-item" style="margin: 1rem 0; padding: 1rem;">
+                                            <h4 style="font-size: 13px; margin-bottom: 0.3rem;">jugador 2</h4>
+                                            <p style="font-size: 11px; margin: 0;">camiseta negra</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Action Section -->
+                                    <div class="stats-grid" style="grid-template-columns: 1fr; gap: 1rem;">
+                                        <div class="stat-card" style="padding: 1.5rem; text-align: center;">
+                                            <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--verde-padel);">✓</h3>
+                                            <p style="font-size: 11px; margin: 0;">Datos listos para guardar</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Save Button -->
+                                    <div style="text-align: center; margin-top: 1rem;">
+                                        <div class="action-button" style="padding: 12px 24px; font-size: 12px; border-radius: 25px; display: inline-block;">
+                                            guardar datos
+                                        </div>
+                                    </div>
+
+                                    <!-- Progress Indicator -->
+                                    <div class="progress-container" style="margin-top: 1rem;">
+                                        <div class="progress-label">
+                                            <span style="font-size: 10px;">Progreso de sesión</span>
+                                            <span style="font-size: 10px; color: var(--verde-padel);">85%</span>
+                                        </div>
+                                        <div class="progress-bar-animated" style="width: 85%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Mobile Footer -->
+                                <div class="mobile-footer" style="text-align: center;">
+                                    <div class="bar-chart-mobile" style="height: 60px; padding: 0.5rem;">
+                                        <div class="bar-mobile" style="height: 20px;"></div>
+                                        <div class="bar-mobile" style="height: 35px;"></div>
+                                        <div class="bar-mobile" style="height: 25px;"></div>
+                                        <div class="bar-mobile" style="height: 40px;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paso 8: Planes de suscripción -->
+                        <div class="tutorial-step" data-step="8">
+                            <div class="mobile-step-layout">
+                                <!-- Status Bar -->
+                                <div class="mobile-status-bar">
+                                    <div>9:47</div>
+                                    <div class="status-icons">
+                                        <div class="signal-bar"></div>
+                                        <div class="signal-bar"></div>
+                                        <div class="signal-bar"></div>
+                                        <div class="battery-icon">
+                                            <div class="battery-level"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Header Card -->
+                                <div class="stat-card mobile-header">
+                                    <div class="logo-container">
+                                        <div class="mobile-logo"></div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Welcome Message -->
+                                <div class="notification-banner">
+                                    <div class="notification-title">¡Hola Luis Miguel G.!</div>
+                                    <div class="notification-subtitle">¿Has probado nuestro plan PRO?</div>
+                                </div>
+                                
+                                <!-- Plans Grid -->
+                                <div class="plans-grid">
+                                    <!-- Free Plan -->
+                                    <div class="plan-card free-plan">
+                                        <div class="plan-header">
+                                            <div class="plan-icon">✨</div>
+                                            <div class="plan-name">FREE</div>
+                                        </div>
+                                        <div class="features-list">
+                                            <div class="advantage-item">
+                                                <div class="advantage-icon"></div>
+                                                <span>Guarda datos de juego</span>
+                                            </div>
+                                            <div class="advantage-item">
+                                                <div class="advantage-icon"></div>
+                                                <span>Encuentra centros en España</span>
+                                            </div>
+                                            <div class="advantage-item">
+                                                <div class="advantage-icon"></div>
+                                                <span>Estadísticas básicas</span>
+                                            </div>
+                                        </div>
+                                        <div class="plan-price free-price">GRATIS</div>
+                                    </div>
+                                    
+                                    <!-- PRO Plan -->
+                                    <div class="plan-card pro-plan">
+                                        <div class="pro-badge">PRO</div>
+                                        <div class="plan-header">
+                                            <div class="plan-icon pro-icon">🚀</div>
+                                            <div class="plan-name pro-name">PRO</div>
+                                        </div>
+                                        <div class="features-list pro-features">
+                                            <div class="advantage-item">
+                                                <div class="advantage-icon pro-advantage"></div>
+                                                <span>Reserva pistas</span>
+                                            </div>
+                                            <div class="advantage-item">
+                                                <div class="advantage-icon pro-advantage"></div>
+                                                <span>Torneos exclusivos</span>
+                                            </div>
+                                            <div class="advantage-item">
+                                                <div class="advantage-icon pro-advantage"></div>
+                                                <span>Red social</span>
+                                            </div>
+                                            <div class="advantage-item">
+                                                <div class="advantage-icon pro-advantage"></div>
+                                                <span>Estadísticas PRO</span>
+                                            </div>
+                                            <div class="advantage-item">
+                                                <div class="advantage-icon pro-advantage"></div>
+                                                <span>Graba jugadas</span>
+                                            </div>
+                                            <div class="advantage-item">
+                                                <div class="advantage-icon pro-advantage"></div>
+                                                <span>Streaming en vivo</span>
+                                            </div>
+                                            <div class="advantage-item">
+                                                <div class="advantage-icon pro-advantage"></div>
+                                                <span>Encuentra entrenador</span>
+                                            </div>
+                                        </div>
+                                        <div class="plan-price pro-price">
+                                            <div class="price-amount">3€/mes</div>
+                                            <div class="price-trial">Prueba gratis 7 días</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paso 9: Menú principal -->
+                        <div class="tutorial-step" data-step="9">
+                            <div class="mobile-step-layout">
+                                <!-- User Profile Header -->
+                                <div class="profile-header">
+                                    <div class="profile-avatar">👤</div>
+                                    <div class="profile-name">Luis Miguel G.</div>
+                                </div>
+                                
+                                <!-- Main Menu Actions -->
+                                <div class="menu-actions">
+                                    <div class="action-button primary-action">
+                                        reservar pista
+                                    </div>
+                                    <div class="action-button secondary-action">
+                                        crear torneo
+                                    </div>
+                                    <div class="action-button tertiary-action">
+                                        añadir amigo
+                                    </div>
+                                    <div class="action-button profile-action">
+                                        mi perfil
+                                    </div>
+                                </div>
+                                
+                                <!-- Background Logo -->
+                                <div class="background-logo">
+                                    <div class="logo-watermark"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paso 10: Funciones adicionales -->
+                        <div class="tutorial-step" data-step="10">
+                            <div class="mobile-step-layout">
+                                <!-- User Profile Header -->
+                                <div class="profile-header">
+                                    <div class="profile-avatar">👤</div>
+                                    <div class="profile-name">Luis Miguel G.</div>
+                                </div>
+                                
+                                <!-- Additional Features Menu -->
+                                <div class="menu-actions features-menu">
+                                    <div class="action-button streaming-action">
+                                        streaming
+                                    </div>
+                                    <div class="action-button rewards-action">
+                                        premios
+                                    </div>
+                                    <div class="action-button training-action">
+                                        entrenamiento
+                                    </div>
+                                    <div class="action-button play-action">
+                                        quiero jugar
+                                    </div>
+                                </div>
+                                
+                                <!-- Background Logo -->
+                                <div class="background-logo">
+                                    <div class="logo-watermark"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paso 11: Sistema de reservas -->
+                        <div class="tutorial-step" data-step="11">
+                            <div style="background: #4a4a4a; color: white; padding: 15px; height: 100%; display: flex; flex-direction: column; gap: 15px;">
+                                <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px;">
+                                    <div style="display: flex; align-items: center; gap: 10px;">
+                                        <div style="width: 40px; height: 40px; background: #666; border-radius: 50%; display: flex; align-items: center; justify-content: center;">👤</div>
+                                        <span style="font-size: 16px; font-weight: bold;">Luis Miguel G.</span>
+                                    </div>
+                                    <div style="background: #1a237e; color: white; padding: 8px 15px; border-radius: 20px; font-size: 12px;">reservar pista</div>
+                                </div>
+                                <div style="background: #333; padding: 15px; border-radius: 10px; text-align: center;">
+                                    <div style="font-size: 18px; font-weight: bold; margin-bottom: 10px;">CENTRO BE OK</div>
+                                </div>
+                                <div style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; margin: 10px 0;">
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7b1fa2; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7b1fa2; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7b1fa2; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7b1fa2; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                    <div style="width: 25px; height: 25px; background: #7cb342; border-radius: 3px;"></div>
+                                </div>
+                                <div style="background: #1a237e; color: white; padding: 10px; border-radius: 20px; text-align: center; font-size: 14px; font-weight: bold;">SALDO 43 €</div>
+                                <div style="text-align: center; font-size: 12px; margin: 5px 0;">
+                                    <div style="margin-bottom: 5px;">CENTROS CON</div>
+                                    <div>MARCADOR AUTOMÁTICO 🔍</div>
+                                </div>
+                                <div style="display: flex; flex-direction: column; gap: 5px;">
+                                    <div style="background: #7cb342; color: white; padding: 8px; border-radius: 15px; text-align: center; font-size: 12px;">GRANA PADEL 3.8KM</div>
+                                    <div style="background: #7cb342; color: white; padding: 8px; border-radius: 15px; text-align: center; font-size: 12px;">CENTRAL PADEL 13.8KM</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paso 12: Reserva específica -->
+                        <div class="tutorial-step" data-step="12">
+                            <div style="background: #4a4a4a; color: white; padding: 15px; height: 100%; display: flex; flex-direction: column; gap: 15px;">
+                                <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px;">
+                                    <div style="display: flex; align-items: center; gap: 10px;">
+                                        <div style="width: 40px; height: 40px; background: #666; border-radius: 50%; display: flex; align-items: center; justify-content: center;">👤</div>
+                                        <span style="font-size: 16px; font-weight: bold;">Luis Miguel G.</span>
+                                    </div>
+                                    <div style="background: #1a237e; color: white; padding: 8px 15px; border-radius: 20px; font-size: 12px;">reservar pista</div>
+                                </div>
+                                <div style="background: #333; padding: 15px; border-radius: 10px; text-align: center;">
+                                    <div style="font-size: 18px; font-weight: bold; margin-bottom: 10px;">CENTRO BE OK</div>
+                                </div>
+                                <div style="text-align: center; color: white; font-size: 16px; margin: 15px 0;">
+                                    <div style="font-weight: bold;">pista 2</div>
+                                    <div style="font-size: 14px;">hora 19:00</div>
+                                </div>
+                                <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 20px;">
+                                    <div style="display: flex; align-items: center; gap: 10px; padding: 8px; background: #333; border-radius: 8px;">
+                                        <div style="width: 30px; height: 30px; background: #ff5722; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">👤</div>
+                                        <span style="font-size: 14px;">JAIME</span>
+                                        <div style="margin-left: auto; width: 20px; height: 20px; background: #333; border-radius: 3px; display: flex; align-items: center; justify-content: center;">⏳</div>
+                                    </div>
+                                    <div style="display: flex; align-items: center; gap: 10px; padding: 8px; background: #333; border-radius: 8px;">
+                                        <div style="width: 30px; height: 30px; background: #ff5722; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">👤</div>
+                                        <span style="font-size: 14px;">JAVIER</span>
+                                        <div style="margin-left: auto; display: flex; gap: 5px;">
+                                            <div style="width: 20px; height: 20px; background: #4caf50; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px;">✓</div>
+                                            <div style="background: #333; color: white; padding: 4px 8px; border-radius: 10px; font-size: 10px;">COLOR CAMISETA NEGRO</div>
+                                        </div>
+                                    </div>
+                                    <div style="display: flex; align-items: center; gap: 10px; padding: 8px; background: #333; border-radius: 8px;">
+                                        <div style="width: 30px; height: 30px; background: #ff5722; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">👤</div>
+                                        <span style="font-size: 14px;">OSCAR</span>
+                                        <div style="margin-left: auto; display: flex; gap: 5px;">
+                                            <div style="width: 20px; height: 20px; background: #4caf50; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px;">✓</div>
+                                            <div style="background: #7cb342; color: white; padding: 4px 8px; border-radius: 10px; font-size: 10px;">COLOR CAMISETA VERDE</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="background: #7cb342; color: white; padding: 12px; border-radius: 20px; text-align: center; font-size: 12px; margin-top: 15px;">RECONOCIMIENTO PERFIL AUTOMÁTICO</div>
+                                <div style="text-align: center; margin-top: 10px;">
+                                    <div style="width: 40px; height: 40px; background: #f4f4f4; border: 3px solid #333; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 20px;">📷</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Continúo con los pasos restantes... -->
+                        <div class="tutorial-step" data-step="13">
+                            <div class="mobile-step-layout" style="background: linear-gradient(135deg, var(--negro-azulado) 0%, var(--gris-grafito) 100%); font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+                                
+                                <!-- Efecto de fondo radial -->
+                                <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(circle at center, rgba(0, 196, 124, 0.08) 0%, transparent 70%); pointer-events: none;"></div>
+                                
+                                <!-- Mobile Header -->
+                                <div class="mobile-header">
+                                    <div style="display: flex; align-items: center; gap: 8px;">
+                                        <div class="user-avatar">LM</div>
+                                        <span class="gradient-text" style="font-size: 11px;">Luis Miguel G.</span>
+                                    </div>
+                                    <div class="action-button" style="background: linear-gradient(135deg, #007bff, #0056b3);">
+                                        reservar pista
+                                    </div>
+                                </div>
+
+                                <!-- Mobile Content -->
+                                <div class="mobile-content">
+                                    <!-- Centro Title Card -->
+                                    <div class="highlight-card" style="margin: 0.5rem 0; padding: 1rem;">
+                                        <h3 style="font-size: 14px; margin: 0;">CENTRO BE OK</h3>
+                                    </div>
+
+                                    <!-- Vision Analysis Card -->
+                                    <div class="advantage-item">
+                                        <div style="display: flex; align-items: center; justify-content: center; margin-bottom: 1rem;">
+                                            <div style="width: 100px; height: 80px; background: linear-gradient(135deg, #dc3545, #b02a37); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px; font-weight: 600; box-shadow: 0 4px 15px rgba(220, 53, 69, 0.3);">
+                                                👤 Usuario
+                                            </div>
+                                        </div>
+                                        <h4 style="font-size: 10px; margin-bottom: 0.5rem;">Análisis de Visión por Computadora</h4>
+                                        <p style="font-size: 8px; line-height: 1.4;">Programa analiza ropa automáticamente</p>
+                                    </div>
+
+                                    <!-- Status Grid -->
+                                    <div class="stats-grid" style="grid-template-columns: 1fr; gap: 0.5rem;">
+                                        <div class="stat-card" style="padding: 1rem;">
+                                            <h3 style="font-size: 1.2rem; margin-bottom: 0.3rem;">✓</h3>
+                                            <p style="font-size: 9px; margin: 0;">Perfecto Luis Miguel!</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Result Card -->
+                                    <div class="summary-card" style="padding: 1rem;">
+                                        <div class="status-badge success" style="margin-bottom: 0.5rem;">DISPONIBLE</div>
+                                        <p style="font-size: 9px; color: var(--blanco-suave); margin: 0;">El color rojo está disponible</p>
+                                    </div>
+                                </div>
+
+                                <!-- Mobile Footer -->
+                                <div class="mobile-footer" style="text-align: center;">
+                                    <div class="mini-chart">
+                                        <div class="mini-bar" style="height: 8px;"></div>
+                                        <div class="mini-bar" style="height: 12px;"></div>
+                                        <div class="mini-bar" style="height: 10px;"></div>
+                                        <div class="mini-bar" style="height: 6px;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tutorial-step" data-step="14">
+                            <div class="mobile-step-layout" style="background: linear-gradient(135deg, var(--negro-azulado) 0%, var(--gris-grafito) 100%); font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+                                
+                                <!-- Efecto de fondo radial -->
+                                <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(circle at center, rgba(0, 196, 124, 0.08) 0%, transparent 70%); pointer-events: none;"></div>
+                                
+                                <!-- Mobile Header -->
+                                <div class="mobile-header">
+                                    <div class="gradient-text" style="font-size: 12px; font-weight: 600;">MI PERFIL</div>
+                                    <div style="width: 16px; height: 16px; background: #6c757d; border-radius: 50%;"></div>
+                                </div>
+
+                                <!-- Mobile Content -->
+                                <div class="mobile-content">
+                                    <!-- User Profile Card -->
+                                    <div class="phase-card" style="margin: 0.5rem 0; padding: 1rem;">
+                                        <div style="display: flex; align-items: center; gap: 12px;">
+                                       
+                                            <div style="flex-grow: 1;">
+                                                <h3 style="font-size: 12px; color: var(--verde-padel); margin: 0 0 0.3rem 0;">Luis Miguel G.</h3>
+                                                <div class="metrics-grid" style="gap: 0.5rem; margin: 0;">
+                                                    <div class="metric-card" style="padding: 0.3rem;">
+                                                        <h4 style="font-size: 1rem;">31</h4>
+                                                        <p style="font-size: 7px;">EDAD</p>
+                                                    </div>
+                                                    <div class="metric-card" style="padding: 0.3rem;">
+                                                        <h4 style="font-size: 1rem;">4</h4>
+                                                        <p style="font-size: 7px;">AMIGOS</p>
+                                                    </div>
+                                                    <div class="metric-card" style="padding: 0.3rem;">
+                                                        <h4 style="font-size: 1rem;">6</h4>
+                                                        <p style="font-size: 7px;">SESIONES</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- SmartWatch Connection Card -->
+                                    <div class="highlight-card" style="margin: 0.5rem 0; padding: 1rem;">
+                                        <h3 style="font-size: 12px; margin: 0;">CONECTA TU SMARTWATCH</h3>
+                                    </div>
+
+                                    <!-- Device Stats Grid -->
+                                    <div class="advantages-grid" style="grid-template-columns: 1fr; gap: 0.5rem;">
+                                        <div class="advantage-item" style="padding: 1rem;">
+                                            <div style="display: flex; align-items: center; justify-content: center; margin-bottom: 0.5rem;">
+                                                <div style="width: 60px; height: 70px; background: #6c757d; border-radius: 10px; display: flex; align-items: center; justify-content: center;">
+                                                    <div style="width: 45px; height: 45px; background: #2c2c2e; border-radius: 6px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 6px; color: white; text-align: center; line-height: 1.1;">
+                                                        <div>golpes 1540</div>
+                                                        <div>voleas 140</div>
+                                                        <div>dentro 510</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <h4 style="font-size: 10px;">Estadísticas en Tiempo Real</h4>
+                                            <p style="font-size: 7px;">Datos precisos de tu juego</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Connection Status -->
+                                    <div class="summary-card" style="padding: 1rem; text-align: center;">
+                                        <div class="status-badge success" style="margin-bottom: 0.5rem;">BLUETOOTH</div>
+                                        <div style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                                            <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #007bff, #0056b3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; color: white;">📶</div>
+                                            <span style="font-size: 9px; color: var(--blanco-suave);">Conectado</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Mobile Footer -->
+                                <div class="mobile-footer">
+                                    <div class="circular-progress" style="width: 40px; height: 40px;">
+                                        <svg>
+                                            <circle class="progress-circle" cx="20" cy="20" r="16" style="stroke-dasharray: 75 100;"></circle>
+                                        </svg>
+                                        <div class="percentage" style="font-size: 8px;">75%</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tutorial-step" data-step="15">
+                            <div style="background: linear-gradient(180deg, #1a1a1c 0%, #2d2d30 100%); color: white; padding: 12px; height: 100%; display: flex; flex-direction: column; gap: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; position: relative;">
+                                
+                                <!-- Header del usuario -->
+                                <div style="display: flex; align-items: center; justify-content: space-between; padding: 8px;">
+                                    <div style="display: flex; align-items: center; gap: 8px;">
+                                        <div style="width: 32px; height: 32px; background: #666; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px; font-weight: 700;">LM</div>
+                                        <span style="font-size: 11px; font-weight: 700; color: white;">Luis Miguel G.</span>
+                                    </div>
+                                    <div style="background: linear-gradient(135deg, #9c27b0, #7b1fa2); color: white; padding: 8px 16px; border-radius: 25px; font-size: 10px; font-weight: 600; box-shadow: 0 3px 12px rgba(156, 39, 176, 0.3);">
+                                        crear torneo
+                                    </div>
+                                </div>
+
+                                <!-- Título de la pista -->
+                                <div style="font-size: 14px; font-weight: 700; color: white; margin: 10px 0;">
+                                    PISTA 2 - PADEL BE OK
+                                </div>
+
+                                <!-- Sección INVITAR AMIGOS -->
+                                <div style="display: flex; align-items: center; justify-content: space-between; margin: 15px 0;">
+                                    <span style="font-size: 12px; font-weight: 600; color: white;">INVITAR AMIGOS</span>
+                                    <div style="width: 32px; height: 32px; background: linear-gradient(135deg, #17a2b8, #138496); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-size: 14px; font-weight: bold; box-shadow: 0 3px 12px rgba(23, 162, 184, 0.3);">
+                                        +👥
+                                    </div>
+                                </div>
+
+                                <!-- Lista de amigos -->
+                                <div style="display: flex; flex-direction: column; gap: 8px; flex-grow: 1;">
+                                    <!-- JOSE PEDRO -->
+                                    <div style="display: flex; align-items: center; justify-content: space-between; padding: 8px 0;">
+                                        <div style="display: flex; align-items: center; gap: 10px;">
+                                            <div style="width: 28px; height: 28px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 14px;">👤</div>
+                                            <span style="font-size: 11px; font-weight: 600; color: white;">JOSE PEDRO</span>
+                                        </div>
+                                        <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #28a745, #1e7e34); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">✓</div>
+                                    </div>
+
+                                    <!-- MARIA -->
+                                    <div style="display: flex; align-items: center; justify-content: space-between; padding: 8px 0;">
+                                        <div style="display: flex; align-items: center; gap: 10px;">
+                                            <div style="width: 28px; height: 28px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 14px;">👤</div>
+                                            <span style="font-size: 11px; font-weight: 600; color: white;">MARIA</span>
+                                        </div>
+                                        <div style="width: 24px; height: 24px; background: #6c757d; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">⏳</div>
+                                    </div>
+
+                                    <!-- JAIME -->
+                                    <div style="display: flex; align-items: center; justify-content: space-between; padding: 8px 0;">
+                                        <div style="display: flex; align-items: center; gap: 10px;">
+                                            <div style="width: 28px; height: 28px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 14px;">👤</div>
+                                            <span style="font-size: 11px; font-weight: 600; color: white;">JAIME</span>
+                                        </div>
+                                        <div style="width: 24px; height: 24px; background: #6c757d; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">⏳</div>
+                                    </div>
+
+                                    <!-- JAVIER -->
+                                    <div style="display: flex; align-items: center; justify-content: space-between; padding: 8px 0;">
+                                        <div style="display: flex; align-items: center; gap: 10px;">
+                                            <div style="width: 28px; height: 28px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 14px;">👤</div>
+                                            <span style="font-size: 11px; font-weight: 600; color: white;">JAVIER</span>
+                                        </div>
+                                        <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #28a745, #1e7e34); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">✓</div>
+                                    </div>
+
+                                    <!-- LUIS -->
+                                    <div style="display: flex; align-items: center; justify-content: space-between; padding: 8px 0;">
+                                        <div style="display: flex; align-items: center; gap: 10px;">
+                                            <div style="width: 28px; height: 28px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 14px;">👤</div>
+                                            <span style="font-size: 11px; font-weight: 600; color: white;">LUIS</span>
+                                        </div>
+                                        <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #28a745, #1e7e34); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">✓</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tutorial-step" data-step="16">
+                            <div style="background: linear-gradient(180deg, #1a1a1c 0%, #2d2d30 100%); color: white; padding: 12px; height: 100%; display: flex; flex-direction: column; gap: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; position: relative;">
+                                
+                                <!-- Header del usuario -->
+                                <div style="display: flex; align-items: center; gap: 8px; padding: 8px 0;">
+                                    <div style="width: 32px; height: 32px; background: #666; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px; font-weight: 700;">LM</div>
+                                    <span style="font-size: 11px; font-weight: 700; color: white;">Luis Miguel G.</span>
+                                </div>
+
+                                <!-- Título EQUIPOS -->
+                                <div style="font-size: 16px; font-weight: 700; color: white; text-align: center; margin: 10px 0;">
+                                    EQUIPOS
+                                </div>
+
+                                <!-- Bracket de torneo -->
+                                <div style="display: flex; justify-content: center; margin: 15px 0;">
+                                    <div style="width: 180px; height: 100px; background: #f8f9fa; border-radius: 8px; position: relative; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Equipos izquierda -->
+                                        <div style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 12px;">
+                                            <div style="width: 20px; height: 20px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px;">👤</div>
+                                            <div style="width: 20px; height: 20px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px;">👤</div>
+                                            <div style="width: 20px; height: 20px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px;">👤</div>
+                                            <div style="width: 20px; height: 20px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px;">👤</div>
+                                        </div>
+                                        
+                                        <!-- Líneas del bracket -->
+                                        <div style="position: absolute; width: 120px; height: 2px; background: #333; top: 30%;"></div>
+                                        <div style="position: absolute; width: 120px; height: 2px; background: #333; top: 70%;"></div>
+                                        <div style="position: absolute; width: 2px; height: 40px; background: #333; right: 40px; top: 30%;"></div>
+                                        
+                                        <!-- Copa -->
+                                        <div style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); font-size: 24px;">🏆</div>
+                                    </div>
+                                </div>
+
+                                <!-- Sección RETRANSMITIR -->
+                                <div style="text-align: center; margin: 20px 0;">
+                                    <div style="font-size: 14px; font-weight: 700; color: white; margin-bottom: 8px;">RETRANSMITIR</div>
+                                    <div style="font-size: 20px;">📡</div>
+                                </div>
+
+                                <!-- USUARIOS EN DIRECTO -->
+                                <div style="text-align: center; margin: 15px 0;">
+                                    <div style="font-size: 12px; font-weight: 600; color: white; margin-bottom: 8px;">USUARIOS EN DIRECTO</div>
+                                    <div style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                                        <div style="font-size: 24px; font-weight: 800; color: #17a2b8;">17</div>
+                                        <div style="font-size: 16px; color: #17a2b8;">👥</div>
+                                    </div>
+                                </div>
+
+                                <!-- Chat en vivo (simulado) -->
+                                <div style="background: linear-gradient(135deg, #2c2c2e, #1c1c1e); border-radius: 8px; padding: 8px; height: 80px; overflow: hidden; position: relative;">
+                                    <div style="font-size: 7px; color: #adb5bd; line-height: 1.3;">
+                                        <div style="margin-bottom: 2px;">● <span style="color: #28a745;">Usuario1:</span> Gran jugada!</div>
+                                        <div style="margin-bottom: 2px;">● <span style="color: #ffc107;">Usuario2:</span> Vamos equipo!</div>
+                                        <div style="margin-bottom: 2px;">● <span style="color: #dc3545;">Usuario3:</span> Increíble punto</div>
+                                        <div style="margin-bottom: 2px;">● <span style="color: #17a2b8;">Usuario4:</span> 🔥🔥🔥</div>
+                                        <div>● <span style="color: #6f42c1;">Usuario5:</span> Que partido!</div>
+                                    </div>
+                                </div>
+
+                                <!-- Decoración inferior -->
+                                <div style="position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); width: 200px; height: 40px; display: flex; align-items: center; justify-content: center; opacity: 0.3;">
+                                    <div style="color: #28a745; font-size: 20px;">🎾 🏓 🎾</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tutorial-step" data-step="17">
+                            <div style="background: linear-gradient(180deg, #1a1a1c 0%, #2d2d30 100%); color: white; padding: 12px; height: 100%; display: flex; flex-direction: column; gap: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; position: relative;">
+                                
+                                <!-- Header MI PERFIL -->
+                                <div style="display: flex; align-items: center; justify-content: center; padding: 8px; position: relative;">
+                                    <div style="font-size: 12px; font-weight: 600; color: #adb5bd;">MI PERFIL</div>
+                                    <div style="position: absolute; right: 0; width: 16px; height: 16px; background: #6c757d; border-radius: 50%;"></div>
+                                </div>
+
+                                <!-- Perfil de usuario -->
+                                <div style="background: linear-gradient(135deg, #2c2c2e, #1c1c1e); padding: 12px; border-radius: 12px; display: flex; align-items: center; gap: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.3);">
+                                    <div style="width: 40px; height: 40px; background: #666; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 14px; font-weight: 700;">LM</div>
+                                    <div style="flex-grow: 1;">
+                                        <div style="font-size: 12px; font-weight: 700; color: white; margin-bottom: 4px;">Luis Miguel G.</div>
+                                        <div style="display: flex; gap: 16px; font-size: 9px; color: #adb5bd;">
+                                            <div><span style="color: white; font-weight: 600;">31</span></div>
+                                            <div><span style="color: white; font-weight: 600;">AMIGOS</span><br>4</div>
+                                            <div><span style="color: white; font-weight: 600;">SESIONES</span><br>6</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Botones de sesión -->
+                                <div style="display: flex; gap: 8px; margin: 10px 0;">
+                                    <div style="background: linear-gradient(135deg, #1a1d29, #0d1117); color: white; padding: 8px 16px; border-radius: 25px; font-size: 10px; font-weight: 600; flex: 1; text-align: center;">última sesión</div>
+                                    <div style="background: linear-gradient(135deg, #007bff, #0056b3); color: white; padding: 8px 16px; border-radius: 25px; font-size: 10px; font-weight: 600; text-align: center;">24/7/2023</div>
+                                </div>
+
+                                <!-- Estadísticas del partido -->
+                                <div style="background: linear-gradient(135deg, #2c2c2e, #1c1c1e); padding: 12px; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.3);">
+                                    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                                        <div style="display: flex; align-items: center; gap: 8px;">
+                                            <div style="width: 24px; height: 24px; background: #666; border-radius: 50%;"></div>
+                                            <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50%;"></div>
+                                        </div>
+                                        <div style="font-size: 10px; font-weight: 600; color: white;">6 4 6</div>
+                                    </div>
+                                    
+                                    <div style="text-align: center; font-size: 14px; font-weight: 700; color: #17a2b8; margin: 8px 0;">VS</div>
+                                    
+                                    <div style="display: flex; align-items: center; justify-content: space-between;">
+                                        <div style="display: flex; align-items: center; gap: 8px;">
+                                            <div style="width: 24px; height: 24px; background: #666; border-radius: 50%;"></div>
+                                            <div style="width: 24px; height: 24px; background: #666; border-radius: 50%;"></div>
+                                        </div>
+                                        <div style="display: flex; align-items: center; gap: 8px;">
+                                            <div style="font-size: 10px; font-weight: 600; color: white;">4 6 2</div>
+                                            <div style="color: #28a745; font-size: 12px;">✓</div>
+                                            <div style="color: #ffc107; font-size: 12px;">🏆</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Sección mis estadísticas -->
+                                <div style="margin: 15px 0;">
+                                    <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+                                        <span style="font-size: 12px; font-weight: 600; color: white;">mis estadísticas</span>
+                                        <div style="width: 16px; height: 16px; background: linear-gradient(135deg, #6f42c1, #563d7c); border-radius: 50%;"></div>
+                                        <div style="font-size: 12px; color: #17a2b8;">📊</div>
+                                    </div>
+                                    
+                                    <div style="background: linear-gradient(135deg, #9c27b0, #7b1fa2); color: white; padding: 8px; border-radius: 8px; font-size: 9px; line-height: 1.4;">
+                                        <div>golpes dentro 56%</div>
+                                        <div>golpes por hora 45</div>
+                                        <div>velocidad media 90km/h</div>
+                                    </div>
+                                </div>
+
+                                <!-- Botón de reproducción -->
+                                <div style="display: flex; justify-content: center; margin-top: 10px;">
+                                    <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #6c757d, #495057); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 16px;">▶</div>
+                                </div>
+
+                                <!-- Decoración inferior -->
+                                <div style="position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); width: 200px; height: 40px; display: flex; align-items: center; justify-content: center; opacity: 0.3;">
+                                    <div style="color: #28a745; font-size: 20px;">🎾 🏓 🎾</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tutorial-step" data-step="18">
+                            <div style="background: linear-gradient(180deg, #1a1a1c 0%, #2d2d30 100%); color: white; padding: 12px; height: 100%; display: flex; flex-direction: column; gap: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; position: relative;">
+                                
+                                <!-- Header del usuario -->
+                                <div style="display: flex; align-items: center; gap: 8px; padding: 8px 0;">
+                                    <div style="width: 32px; height: 32px; background: #666; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px; font-weight: 700;">LM</div>
+                                    <span style="font-size: 11px; font-weight: 700; color: white;">Luis Miguel G.</span>
+                                </div>
+
+                                <!-- Botón quiero jugar -->
+                                <div style="background: linear-gradient(135deg, #28a745, #1e7e34); color: white; padding: 12px; border-radius: 25px; text-align: center; font-size: 12px; font-weight: 600; box-shadow: 0 6px 20px rgba(40, 167, 69, 0.4); margin: 10px 0;">
+                                    quiero jugar
+                                </div>
+
+                                <!-- Texto disponibles -->
+                                <div style="text-align: center; font-size: 12px; color: white; margin: 10px 0;">
+                                    <div>jugadores disponibles</div>
+                                    <div style="font-weight: 600;">martes 24 enero</div>
+                                </div>
+
+                                <!-- Mapa simulado -->
+                                <div style="display: flex; justify-content: center; margin: 15px 0;">
+                                    <div style="width: 160px; height: 120px; background: linear-gradient(135deg, #e8f5e8, #c8e6c9); border-radius: 12px; position: relative; overflow: hidden;">
+                                        <!-- Líneas del mapa -->
+                                        <div style="position: absolute; width: 100%; height: 2px; background: #fff; top: 30%; opacity: 0.6;"></div>
+                                        <div style="position: absolute; width: 100%; height: 2px; background: #fff; top: 60%; opacity: 0.6;"></div>
+                                        <div style="position: absolute; width: 2px; height: 100%; background: #fff; left: 30%; opacity: 0.6;"></div>
+                                        <div style="position: absolute; width: 2px; height: 100%; background: #fff; left: 70%; opacity: 0.6;"></div>
+                                        
+                                        <!-- Marcadores de ubicación -->
+                                        <div style="position: absolute; top: 25%; left: 40%; width: 12px; height: 12px; background: #dc3545; border-radius: 50% 50% 50% 0; transform: rotate(-45deg);"></div>
+                                        <div style="position: absolute; top: 55%; left: 65%; width: 12px; height: 12px; background: #dc3545; border-radius: 50% 50% 50% 0; transform: rotate(-45deg);"></div>
+                                        
+                                        <!-- Área verde (parque) -->
+                                        <div style="position: absolute; bottom: 10px; right: 15px; width: 30px; height: 20px; background: #28a745; border-radius: 4px; opacity: 0.7;"></div>
+                                        
+                                        <!-- Río azul -->
+                                        <div style="position: absolute; bottom: 0; left: 0; width: 100%; height: 15px; background: linear-gradient(90deg, #007bff, #0056b3); opacity: 0.7;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Lista de centros -->
+                                <div style="display: flex; flex-direction: column; gap: 8px; flex-grow: 1;">
+                                    <div style="display: flex; align-items: center; gap: 8px;">
+                                        <div style="width: 8px; height: 8px; background: #dc3545; border-radius: 50%;"></div>
+                                        <span style="font-size: 11px; font-weight: 600; color: white;">centro be OK</span>
+                                    </div>
+                                    
+                                    <!-- Jugadores disponibles -->
+                                    <div style="display: flex; flex-direction: column; gap: 6px; margin-left: 16px;">
+                                        <div style="display: flex; align-items: center; justify-content: space-between;">
+                                            <div style="display: flex; align-items: center; gap: 8px;">
+                                                <div style="width: 20px; height: 20px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px;">👤</div>
+                                                <span style="font-size: 9px; color: white;">MARIA</span>
+                                                <span style="font-size: 8px; color: #28a745;">102 ⭐</span>
+                                            </div>
+                                            <div style="width: 20px; height: 20px; background: #6c757d; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 10px;">✉</div>
+                                        </div>
+                                        
+                                        <div style="display: flex; align-items: center; justify-content: space-between;">
+                                            <div style="display: flex; align-items: center; gap: 8px;">
+                                                <div style="width: 20px; height: 20px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px;">👤</div>
+                                                <span style="font-size: 9px; color: white;">JAIME</span>
+                                                <span style="font-size: 8px; color: #ffc107;">4560 🏆</span>
+                                            </div>
+                                            <div style="width: 20px; height: 20px; background: #6c757d; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 10px;">✉</div>
+                                        </div>
+                                        
+                                        <div style="display: flex; align-items: center; justify-content: space-between;">
+                                            <div style="display: flex; align-items: center; gap: 8px;">
+                                                <div style="width: 20px; height: 20px; background: linear-gradient(135deg, #dc3545, #c82333); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px;">👤</div>
+                                                <span style="font-size: 9px; color: white;">JAVIER</span>
+                                                <span style="font-size: 8px; color: #6c757d;">2340 💰</span>
+                                            </div>
+                                            <div style="width: 20px; height: 20px; background: #6c757d; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 10px;">✉</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Botón enviar mensaje -->
+                                <div style="background: linear-gradient(135deg, #f8f9fa, #e9ecef); color: #343a40; padding: 10px; border-radius: 25px; text-align: center; font-size: 11px; font-weight: 600; margin-top: 15px;">
+                                    enviar mensaje
+                                </div>
+
+                                <!-- Decoración inferior -->
+                                <div style="position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); width: 200px; height: 40px; display: flex; align-items: center; justify-content: center; opacity: 0.3;">
+                                    <div style="color: #28a745; font-size: 20px;">🎾 🏓 🎾</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tutorial-step" data-step="19">
+                            <img src="PADEL&TECH_files/image037.png" alt="Paso 19">
+                        </div>
+                        <div class="tutorial-step" data-step="20">
+                            <img src="PADEL&TECH_files/image039.png" alt="Paso 20">
+                        </div>
+                        <div class="tutorial-step" data-step="21">
+                            <img src="PADEL&TECH_files/image040.png" alt="Paso 21">
+                        </div>
+                        <div class="tutorial-step" data-step="22">
+                            <img src="PADEL&TECH_files/image041.png" alt="Paso 22">
+                        </div>
+                        <div class="tutorial-step" data-step="23">
+                            <img src="PADEL&TECH_files/image042.png" alt="Paso 23">
+                        </div>
+                        <div class="tutorial-step" data-step="24">
+                            <div style="background: #4a4a4a; color: white; padding: 20px; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+                                <div style="font-size: 24px; margin-bottom: 20px; color: #7cb342;">🎉</div>
+                                <div style="font-size: 18px; font-weight: bold; margin-bottom: 10px;">¡Tutorial Completado!</div>
+                                <div style="font-size: 14px; color: #aaa;">Ya conoces todas las funciones de PadelTech</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tutorial-home-button"></div>
+                </div>
+            </div>
+            
+            <div class="tutorial-explanation" id="tutorialExplanation">
+                <h2><span class="step-number" id="stepNumber">1</span> Selección de Jugadores</h2>
+                <p>En esta pantalla inicial, los jugadores pueden identificarse seleccionando su color de camiseta correspondiente.</p>
+                <ul>
+                    <li>Selecciona tu color de camiseta (gris, negra, azul o verde)</li>
+                    <li>El sistema te identificará automáticamente durante el juego</li>
+                    <li>Puedes ver la información de la pista y hora del partido</li>
+                    <li>El código QR permite acceso rápido a la app</li>
+                </ul>
+                
+                <div class="tutorial-controls">
+                    <button class="control-btn" id="prevBtn" onclick="previousStep()">◀</button>
+                    <button class="control-btn play-pause-btn" id="playPauseBtn" onclick="toggleAutoPlay()">▶</button>
+                    <span class="step-counter" id="stepCounter">1 / 24</span>
+                    <button class="control-btn" id="nextBtn" onclick="nextStep()">▶</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentStep = 1;
+        const totalSteps = 24;
+        let isPlaying = false;
+        let autoPlayInterval;
+        let currentLanguage = 'es';
+        
+        // Translations object
+        const translations = {
+            es: {
+                backText: 'Volver',
+                mainTitle: 'Tutorial de la APP',
+                mainSubtitle: 'Aprende a usar todas las funciones de PadelTech paso a paso'
+            },
+            zh: {
+                backText: '返回',
+                mainTitle: 'APP教程',
+                mainSubtitle: '逐步学习如何使用PadelTech的所有功能'
+            }
+        };
+
+        const stepExplanations = {
+            es: [
+                {
+                    title: "Selección de Jugadores",
+                    content: "En esta pantalla inicial, los jugadores pueden identificarse seleccionando su color de camiseta correspondiente.",
+                    bullets: [
+                        "Selecciona tu color de camiseta (gris, negra, azul o verde)",
+                        "El sistema te identificará automáticamente durante el juego",
+                        "Puedes ver la información de la pista y hora del partido",
+                        "El código QR permite acceso rápido a la app"
+                    ]
+                },
+                {
+                    title: "Estadísticas del Jugador",
+                    content: "Después de seleccionar tu jugador, puedes ver tus estadísticas en tiempo real.",
+                    bullets: [
+                        "Visualiza tu ritmo de juego actual",
+                        "Consulta el número de golpes realizados",
+                        "Revisa las calorías quemadas durante el partido",
+                        "Accede a consejos personalizados de juego"
+                    ]
+                },
+            {
+                title: "Registro de Usuario",
+                content: "Crea tu cuenta para guardar todas tus estadísticas y progresos.",
+                bullets: [
+                    "Regístrate con redes sociales o email",
+                    "Guarda tu historial de partidos",
+                    "Accede desde cualquier dispositivo",
+                    "Conecta con otros jugadores"
+                ]
+            },
+            {
+                title: "Localización de Centros",
+                content: "Encuentra centros de pádel cerca de tu ubicación.",
+                bullets: [
+                    "Visualiza centros cercanos en el mapa",
+                    "Consulta distancias y ubicaciones exactas",
+                    "Filtra por servicios disponibles",
+                    "Lee reseñas de otros usuarios"
+                ]
+            },
+            {
+                title: "Selección de Pista y Horario",
+                content: "Elige la pista y horario que mejor se adapte a tus necesidades.",
+                bullets: [
+                    "Navega entre diferentes fechas disponibles",
+                    "Consulta la disponibilidad en tiempo real",
+                    "Compara precios por horario",
+                    "Selecciona tu pista favorita"
+                ]
+            },
+            {
+                title: "Configuración de Jugadores",
+                content: "Configura los jugadores que participarán en el partido.",
+                bullets: [
+                    "Asigna colores de camiseta a cada jugador",
+                    "Configura la identificación automática",
+                    "Establece las posiciones iniciales",
+                    "Prepara el sistema de reconocimiento"
+                ]
+            },
+            {
+                title: "Guardado de Datos",
+                content: "Confirma el guardado de tus preferencias y configuración.",
+                bullets: [
+                    "Guarda tu configuración de jugador",
+                    "Confirma tus datos personales",
+                    "Establece preferencias de notificaciones",
+                    "Prepara el inicio del partido"
+                ]
+            },
+            {
+                title: "Planes de Suscripción",
+                content: "Descubre las diferentes opciones de suscripción disponibles.",
+                bullets: [
+                    "Compara funciones gratuitas vs PRO",
+                    "Accede a estadísticas avanzadas",
+                    "Disfruta de funciones premium",
+                    "Obtén análisis detallado de juego"
+                ]
+            },
+            {
+                title: "Menú Principal",
+                content: "Navega por las diferentes opciones del menú principal.",
+                bullets: [
+                    "Reserva nuevas pistas",
+                    "Crea torneos personalizados",
+                    "Añade amigos a tu red",
+                    "Accede a tu perfil personal"
+                ]
+            },
+            {
+                title: "Funciones Adicionales",
+                content: "Explora funciones adicionales como streaming y entrenamientos.",
+                bullets: [
+                    "Transmite tus partidos en vivo",
+                    "Accede a premios y recompensas",
+                    "Programa sesiones de entrenamiento",
+                    "Encuentra compañeros de juego"
+                ]
+            },
+            {
+                title: "Sistema de Reservas",
+                content: "Utiliza el sistema inteligente de reservas de pistas.",
+                bullets: [
+                    "Visualiza disponibilidad en tiempo real",
+                    "Consulta tu saldo disponible",
+                    "Encuentra centros con marcador automático",
+                    "Compara distancias a diferentes centros"
+                ]
+            },
+            {
+                title: "Reserva de Pista Específica",
+                content: "Completa la reserva de tu pista seleccionada.",
+                bullets: [
+                    "Confirma horario y pista elegida",
+                    "Registra jugadores participantes",
+                    "Configura colores de identificación",
+                    "Activa reconocimiento automático de perfil"
+                ]
+            },
+            {
+                title: "Reconocimiento Visual",
+                content: "El sistema analiza tu vestimenta para identificarte automáticamente.",
+                bullets: [
+                    "Visión por ordenador analiza tu ropa",
+                    "Identificación automática por color",
+                    "Confirmación de detección exitosa",
+                    "Sistema listo para iniciar seguimiento"
+                ]
+            },
+            {
+                title: "Conexión con Smartwatch",
+                content: "Conecta tu reloj inteligente para métricas adicionales.",
+                bullets: [
+                    "Sincroniza con dispositivos Bluetooth",
+                    "Obtén datos de frecuencia cardíaca",
+                    "Monitorea calorías en tiempo real",
+                    "Registra métricas de rendimiento"
+                ]
+            },
+            {
+                title: "Creación de Torneos",
+                content: "Organiza torneos personalizados con tus amigos.",
+                bullets: [
+                    "Invita jugadores a tu torneo",
+                    "Configura formato de competición",
+                    "Programa fechas y horarios",
+                    "Gestiona confirmaciones de participación"
+                ]
+            },
+            {
+                title: "Sistema de Equipos",
+                content: "Visualiza la organización por equipos y sistema de retransmisión.",
+                bullets: [
+                    "Consulta bracket del torneo",
+                    "Configura transmisión en vivo",
+                    "Visualiza usuarios conectados",
+                    "Accede a chat en tiempo real"
+                ]
+            },
+            {
+                title: "Perfil y Estadísticas",
+                content: "Revisa tu perfil personal y estadísticas de juego.",
+                bullets: [
+                    "Consulta tu edad, amigos y sesiones",
+                    "Revisa tu última sesión de juego",
+                    "Analiza resultados de partidos",
+                    "Compara estadísticas personales"
+                ]
+            },
+            {
+                title: "Estadísticas Globales",
+                content: "Accede a tus estadísticas acumuladas de todos los partidos.",
+                bullets: [
+                    "Distancia total recorrida",
+                    "Número total de golpes",
+                    "Registro de voleas y remates",
+                    "Conteo de bolas fuera de pista"
+                ]
+            },
+            {
+                title: "Galería de Videos",
+                content: "Visualiza y gestiona tus clips de video grabados.",
+                bullets: [
+                    "Reproduce highlights de tus partidos",
+                    "Navega entre diferentes fechas",
+                    "Controla reproducción de videos",
+                    "Accede a biblioteca de clips"
+                ]
+            },
+            {
+                title: "Sistema de Puntos",
+                content: "Gestiona tu saldo de puntos y recompensas en la plataforma.",
+                bullets: [
+                    "Consulta saldo actual de puntos",
+                    "Visualiza diferentes niveles de saldo",
+                    "Accede a recompensas disponibles",
+                    "Juega como PRO para ganar puntos"
+                ]
+            },
+            {
+                title: "Entrenamiento Personal",
+                content: "Accede a sesiones de entrenamiento con profesores especializados.",
+                bullets: [
+                    "Selecciona profesores disponibles",
+                    "Consulta tarifas por hora",
+                    "Visualiza disponibilidad de horarios",
+                    "Reserva sesiones de entrenamiento"
+                ]
+            },
+            {
+                title: "Búsqueda de Compañeros",
+                content: "Encuentra jugadores disponibles en tu área para formar partidos.",
+                bullets: [
+                    "Localiza centros en tu ciudad",
+                    "Consulta disponibilidad de jugadores",
+                    "Revisa horarios preferenciales",
+                    "Envía invitaciones de juego"
+                ]
+            },
+            {
+                title: "Comunicación con Jugadores",
+                content: "Conecta y comunícate con otros jugadores de la plataforma.",
+                bullets: [
+                    "Visualiza jugadores por ubicación",
+                    "Consulta perfiles y puntuaciones",
+                    "Envía mensajes directos",
+                    "Coordina encuentros de juego"
+                ]
+            },
+            {
+                title: "¡Tutorial Completado!",
+                content: "Has completado exitosamente el tutorial de PadelTech. ¡Ya estás listo para usar todas las funciones!",
+                bullets: [
+                    "Conoces todas las funciones principales",
+                    "Puedes reservar pistas y jugar",
+                    "Accedes a estadísticas avanzadas",
+                    "Formas parte de la comunidad PadelTech"
+                ]
+            }],
+           
+        };
+
+        function updateStep() {
+            // Cambiar directamente al paso actual sin ocultar todos primero
+            const currentStepElement = document.querySelector(`[data-step="${currentStep}"]`);
+            if (currentStepElement) {
+                // Ocultar solo los otros pasos
+                document.querySelectorAll('.tutorial-step').forEach(step => {
+                    if (step !== currentStepElement) {
+                        step.classList.remove('active');
+                    }
+                });
+                // Mostrar paso actual
+                currentStepElement.classList.add('active');
+            }
+            
+            // Actualizar contador
+            document.getElementById('stepCounter').textContent = `${currentStep} / ${totalSteps}`;
+            
+            // Actualizar barra de progreso
+            const progress = (currentStep / totalSteps) * 100;
+            document.getElementById('progressFill').style.width = `${progress}%`;
+            
+            // Actualizar explicación sin animación
+            const explanation = stepExplanations[currentLanguage][currentStep - 1];
+            const explanationDiv = document.getElementById('tutorialExplanation');
+            
+            // Actualizar contenido directamente sin fade
+            explanationDiv.innerHTML = `
+                <h2><span class="step-number">${currentStep}</span> ${explanation.title}</h2>
+                <p>${explanation.content}</p>
+                <ul>
+                    ${explanation.bullets.map(bullet => `<li>${bullet}</li>`).join('')}
+                </ul>
+                
+                <div class="tutorial-controls">
+                    <button class="control-btn" id="prevBtn" onclick="previousStep()">◀</button>
+                    <button class="control-btn play-pause-btn" id="playPauseBtn" onclick="toggleAutoPlay()">▶</button>
+                    <span class="step-counter" id="stepCounter">${currentStep} / ${totalSteps}</span>
+                    <button class="control-btn" id="nextBtn" onclick="nextStep()">▶</button>
+                </div>
+            `;
+            
+            // Actualizar botones
+            document.getElementById('prevBtn').disabled = currentStep === 1;
+            document.getElementById('nextBtn').disabled = currentStep === totalSteps;
+        }
+
+        function nextStep() {
+            if (currentStep < totalSteps) {
+                currentStep++;
+                updateStep();
+            }
+        }
+
+        function previousStep() {
+            if (currentStep > 1) {
+                currentStep--;
+                updateStep();
+            }
+        }
+
+        function toggleAutoPlay() {
+            const btn = document.getElementById('playPauseBtn');
+            
+            if (isPlaying) {
+                // Pausar
+                clearInterval(autoPlayInterval);
+                btn.textContent = '▶';
+                isPlaying = false;
+            } else {
+                // Reproducir
+                btn.textContent = '⏸';
+                isPlaying = true;
+                autoPlayInterval = setInterval(() => {
+                    if (currentStep < totalSteps) {
+                        nextStep();
+                    } else {
+                        toggleAutoPlay(); // Pausar al final
+                    }
+                }, 3000); // Cambiar cada 3 segundos
+            }
+        }
+
+        // Controles de teclado
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') {
+                nextStep();
+            } else if (e.key === 'ArrowLeft') {
+                previousStep();
+            } else if (e.key === ' ') {
+                e.preventDefault();
+                toggleAutoPlay();
+            }
+        });
+
+        // Language change function
+        // Removed language selector function as per user request
+
+        // Inicializar
+        updateStep();
+    </script>
+</body>
+</html>

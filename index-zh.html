@@ -1,0 +1,1874 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PADEL & TECH - 人工智能板式网球</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="PADEL&TECH_files/image001.png">
+</head>
+<body>
+    <!-- 导航 -->
+    <nav>
+        <div class="container">
+            <div class="logo">PADEL & TECH</div>
+            <ul>
+                <li><a href="#inicio">首页</a></li>
+                <li><a href="#producto">产品</a></li>
+                <li><a href="#mercado">市场</a></li>
+                <li><a href="#competencia">竞争</a></li>
+                <li><a href="#marketing">营销</a></li>
+          
+                <li><a href="#app">APP</a></li>
+       
+              
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="language-selector" style="display: flex; justify-content: center; gap: 16px; margin: 24px 0;">
+                <button id="langEs" class="lang-btn" aria-label="Español" title="Español" onclick="changeLanguage('index.html')" style="background: #f5f5f5; color: #222; border: 2px solid #00C47C; border-radius: 8px; padding: 10px 24px; font-weight: bold; font-size: 1rem; transition: all 0.2s;">🇪🇸 Español</button>
+                <button id="langZh" class="lang-btn active" aria-label="中文" title="中文" onclick="changeLanguage('index-zh.html')" style="background: #ff9800; color: #fff; border: 2px solid #ff9800; border-radius: 8px; padding: 10px 24px; font-weight: bold; font-size: 1rem; transition: all 0.2s;">🇨🇳 中文</button>
+            </div>
+            <div class="lang-content lang-es" style="display:none;">
+                <h1>PLAN DE EMPRESA</h1>
+                <p class="subtitle">LUIS MIGUEL GARCIA</p>
+                <img class="hero-image" src="PADEL&TECH_files/image001.png" alt="Logo PADEL & TECH">
+                <div class="ai-banner">
+                    <div>I N T E L I G E N C I A</div>
+                    <div>A R T I F I C I A L</div>
+                </div>
+            </div>
+            <div class="lang-content lang-en" style="display:none;">
+                <h1>BUSINESS PLAN</h1>
+                <p class="subtitle">LUIS MIGUEL GARCIA</p>
+                <img class="hero-image" src="PADEL&TECH_files/image001.png" alt="PADEL & TECH Logo">
+                <div class="ai-banner">
+                    <div>A R T I F I C I A L</div>
+                    <div>I N T E L L I G E N C E</div>
+                </div>
+            </div>
+            <div class="lang-content lang-zh">
+                <h1>商业计划</h1>
+                <p class="subtitle">路易斯·米格尔·加西亚</p>
+                <img class="hero-image" src="PADEL&TECH_files/image001.png" alt="PADEL & TECH 标志">
+                <div class="ai-banner">
+                    <div>人工智能</div>
+                    <div>智能</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function changeLanguage(url) {
+            window.location.href = url;
+        }
+
+        // Improve language selector button active state and color
+        function setActiveLangButton(lang) {
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+                btn.style.background = '#f5f5f5';
+                btn.style.color = '#222';
+            });
+            if (lang === 'es') {
+                document.getElementById('langEs').classList.add('active');
+                document.getElementById('langEs').style.background = '#00C47C';
+                document.getElementById('langEs').style.color = '#fff';
+            } else if (lang === 'zh') {
+                document.getElementById('langZh').classList.add('active');
+                document.getElementById('langZh').style.background = '#ff9800';
+                document.getElementById('langZh').style.color = '#fff';
+            }
+        }
+        // Set initial active button based on current page
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentLang = document.documentElement.lang;
+            setActiveLangButton(currentLang);
+        });
+        document.querySelectorAll('.lang-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const url = this.getAttribute('onclick').match(/'(.*?)'/)[1];
+                const lang = url.includes('index-zh.html') ? 'zh' : 'es';
+                setActiveLangButton(lang);
+            });
+        });
+    </script>
+
+  
+
+    <!-- Sección Descripción del Producto -->
+    <section class="product-description" id="producto">
+        <div class="container">
+            <div class="lang-content lang-es" style="display:none;">
+                <h2>DESCRIPCIÓN DEL PRODUCTO</h2>
+                
+                <div class="product-title">
+                    Análisis de Jugadores y Marcador Inteligente en Tiempo Real para Pistas de Pádel
+                </div>
+
+                <p class="description-text">
+                    Presentamos una solución tecnológica revolucionaria para el pádel: un sistema integral que combina un marcador automatizado en tiempo real con un potente análisis de métricas para cada jugador. Mediante el uso de visión por computador e inteligencia artificial, nuestro sistema identifica a los jugadores, sigue el juego y ofrece estadísticas detalladas, todo ello visualizado al instante en una pantalla en la pista y accesible desde una plataforma online.
+                </p>
+
+                <ul class="features-list">
+                    <li><strong>Sistema de Cámaras Inteligentes:</strong> Un dispositivo de captura de vídeo de alta resolución con soporte integrado para una visión completa de la pista.</li>
+                    <li><strong>Pantalla y Marcador Digital:</strong> Un marcador con pantalla de matriz de puntos que muestra la puntuación en tiempo real, controlado por una placa base con software propio y botones de interacción.</li>
+                    <li><strong>Sensor de Precisión (Acelerómetro):</strong> Un dispositivo con acelerómetro y comunicación inalámbrica para detectar impactos de la pelota y garantizar la máxima precisión en el análisis.</li>
+                </ul>
+
+                <p class="description-text">
+                    Nuestro sistema funciona de la siguiente manera: el vídeo capturado por las cámaras es procesado en tiempo real por nuestro software. Este analiza la trayectoria de la pelota e identifica a cada jugador por el color o número de su camiseta. Los datos y métricas de rendimiento se almacenan en una base de datos segura y se suben a un servidor privado, donde los jugadores pueden acceder a sus estadísticas personales para analizar y mejorar su juego. Para garantizar la máxima fiabilidad, un sensor de impacto (acelerómetro) detecta los choques de la pelota contra las paredes o vallas, perfeccionando la captura de datos y asegurando un análisis de juego óptimo.
+                </p>
+            </div>
+            <div class="lang-content lang-en" style="display:none;">
+                <h2>PRODUCT DESCRIPTION</h2>
+                
+                <div class="product-title">
+                    Real-Time Player Analysis and Smart Scoreboard for Padel Courts
+                </div>
+
+                <p class="description-text">
+                    We present a revolutionary technological solution for padel: an integrated system that combines a real-time automated scoreboard with powerful metrics analysis for each player. Using computer vision and artificial intelligence, our system identifies players, tracks the game, and provides detailed statistics, all displayed instantly on a court screen and accessible via an online platform.
+                </p>
+
+                <ul class="features-list">
+                    <li><strong>Smart Camera System:</strong> A high-resolution video capture device with built-in support for full court vision.</li>
+                    <li><strong>Digital Screen and Scoreboard:</strong> A dot matrix display scoreboard showing real-time scores, controlled by a custom motherboard with proprietary software and interaction buttons.</li>
+                    <li><strong>Precision Sensor (Accelerometer):</strong> A device with an accelerometer and wireless communication to detect ball impacts and ensure maximum analysis accuracy.</li>
+                </ul>
+
+                <p class="description-text">
+                    Our system works as follows: video captured by cameras is processed in real time by our software. It analyzes the ball trajectory and identifies each player by shirt color or number. Performance data and metrics are stored in a secure database and uploaded to a private server, where players can access their personal statistics to analyze and improve their game. To ensure maximum reliability, an impact sensor (accelerometer) detects ball hits against walls or fences, refining data capture and ensuring optimal game analysis.
+                </p>
+            </div>
+            <div class="lang-content lang-zh">
+                <h2>产品描述</h2>
+                
+                <div class="product-title">
+                    实时球员分析和智能记分牌，适用于帕德尔球场
+                </div>
+
+                <p class="description-text">
+                    我们提供了一种革命性的帕德尔技术解决方案：一个集成系统，结合了实时自动记分牌和针对每个球员的强大指标分析。通过计算机视觉和人工智能，我们的系统识别球员，跟踪比赛，并提供详细的统计数据，所有这些都即时显示在球场屏幕上，并可通过在线平台访问。
+                </p>
+
+                <ul class="features-list">
+                    <li><strong>智能摄像系统：</strong>一款高分辨率视频捕捉设备，内置支持全场视野。</li>
+                    <li><strong>数字屏幕和记分牌：</strong>一个点阵显示记分牌，显示实时比分，由定制主板控制，配备专有软件和交互按钮。</li>
+                    <li><strong>精密传感器（加速度计）：</strong>一款带有加速度计和无线通信的设备，用于检测球的撞击，确保分析的最大精度。</li>
+                </ul>
+
+                <p class="description-text">
+                    我们的系统工作原理如下：摄像头捕获的视频由我们的软件实时处理。它分析球的轨迹，并通过球衣颜色或号码识别每个球员。性能数据和指标存储在安全数据库中，并上传到私人服务器，球员可以访问他们的个人统计数据以分析和改进他们的游戏。为了确保最大可靠性，撞击传感器（加速度计）检测球击中墙壁或围栏，完善数据捕获，确保最佳比赛分析。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Análisis de Mercado -->
+    <section class="market-analysis" id="mercado">
+        <div class="container">
+            <h2>市场分析</h2>
+            
+            <div class="market-intro">
+                <p class="market-text">
+                    根据 <strong>Playtomic</strong> 和 <strong>Deloitte</strong> 联合进行的全球板式网球报告，
+                    板式网球市场在全球范围内呈指数级增长。
+                </p>
+            </div>
+
+            <div class="market-stats">
+                <!-- Gráfica de Barras del Mercado -->
+                <div class="bar-chart chart-container">
+                    <div class="bar" data-value="15.3K" data-height="76" style="height: 76%;">
+                        <div class="bar-label">西班牙</div>
+                    </div>
+                    <div class="bar" data-value="25M" data-height="100" style="height: 100%;">
+                        <div class="bar-label">玩家</div>
+                    </div>
+                    <div class="bar" data-value="$325M" data-height="65" style="height: 65%;">
+                        <div class="bar-label">价值</div>
+                    </div>
+                    <div class="bar" data-value="40K+" data-height="80" style="height: 80%;">
+                        <div class="bar-label">球场</div>
+                    </div>
+                    <div class="bar" data-value="31K+" data-height="62" style="height: 62%;">
+                        <div class="bar-label">欧洲</div>
+                    </div>
+                    <div class="bar" data-value="26%" data-height="52" style="height: 52%;">
+                        <div class="bar-label">增长</div>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card spain">
+                        <div class="circular-progress">
+                            <svg>
+                                <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="76"></circle>
+                            </svg>
+                            <div class="percentage">76%</div>
+                        </div>
+                        <div class="counter-wrapper">
+                            <div class="animated-counter" data-target="15300">0</div>
+                        </div>
+                        <div class="stat-label">西班牙板式网球场</div>
+                        <div class="stat-date">2023年1月</div>
+                        <div class="progress-container">
+                            <div class="progress-label">
+                                <span class="progress-title">全球参与度</span>
+                                <span class="progress-value">38%</span>
+                            </div>
+                            <div class="progress-bar" data-progress="38" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card global-players">
+                        <div class="circular-progress">
+                            <svg>
+                                <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="100"></circle>
+                            </svg>
+                            <div class="percentage">100%</div>
+                        </div>
+                        <div class="counter-wrapper">
+                            <div class="animated-counter" data-target="25000000">0</div>
+                        </div>
+                        <div class="stat-label">全球玩家</div>
+                        <div class="stat-sublabel">全球范围</div>
+                        <div class="progress-container">
+                            <div class="progress-label">
+                                <span class="progress-title">与2020年相比增长</span>
+                                <span class="progress-value">180%</span>
+                            </div>
+                            <div class="progress-bar" data-progress="80" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card market-value">
+                        <div class="circular-progress">
+                            <svg>
+                                <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="65"></circle>
+                            </svg>
+                            <div class="percentage">65%</div>
+                        </div>
+                        <div class="counter-wrapper">
+                            <div class="animated-counter" data-target="325">0</div>
+                        </div>
+                        <div class="stat-label">市场价值</div>
+                        <div class="stat-sublabel">百万美元</div>
+                        <div class="progress-container">
+                            <div class="progress-label">
+                                <span class="progress-title">2026年潜力</span>
+                                <span class="progress-value">5亿+</span>
+                            </div>
+                            <div class="progress-bar" data-progress="65" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card global-courts">
+                        <div class="circular-progress">
+                            <svg>
+                                <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="80"></circle>
+                            </svg>
+                            <div class="percentage">80%</div>
+                        </div>
+                        <div class="counter-wrapper">
+                            <div class="animated-counter" data-target="40000">0</div>
+                        </div>
+                        <div class="stat-label">全球球场</div>
+                        <div class="stat-date">2023年</div>
+                        <div class="progress-container">
+                            <div class="progress-label">
+                                <span class="progress-title">2026年目标</span>
+                                <span class="progress-value">6万</span>
+                            </div>
+                            <div class="progress-bar" data-progress="67" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card europe">
+                        <div class="circular-progress">
+                            <svg>
+                                <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="77"></circle>
+                            </svg>
+                            <div class="percentage">77%</div>
+                        </div>
+                        <div class="counter-wrapper">
+                            <div class="animated-counter" data-target="31000">0</div>
+                        </div>
+                        <div class="stat-label">欧洲球场</div>
+                        <div class="stat-sublabel">占全球总数的77%</div>
+                        <div class="progress-container">
+                            <div class="progress-label">
+                                <span class="progress-title">欧洲主导地位</span>
+                                <span class="progress-value">77%</span>
+                            </div>
+                            <div class="progress-bar" data-progress="77" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card growth">
+                        <div class="circular-progress">
+                            <svg>
+                                <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="26"></circle>
+                            </svg>
+                            <div class="percentage">26%</div>
+                        </div>
+                        <div class="counter-wrapper">
+                            <div class="animated-counter" data-target="26">0</div>
+                        </div>
+                        <div class="stat-label">年增长率</div>
+                        <div class="stat-sublabel">截至2025年</div>
+                        <div class="progress-container">
+                            <div class="progress-label">
+                                <span class="progress-title">与其他运动相比</span>
+                                <span class="progress-value">5倍以上</span>
+                            </div>
+                            <div class="progress-bar" data-progress="90" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="market-projection">
+                <div class="projection-card">
+                    <h3>2026年预测</h3>
+                    <div class="projection-content">
+                        <div class="projection-number">60,000</div>
+                        <div class="projection-label">预计球场</div>
+                        <div class="projection-growth">与2023年相比增长50%</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="market-opportunity">
+                <h3>市场机会</h3>
+                <div class="opportunity-grid">
+                    <div class="opportunity-item">
+                        <div class="opportunity-icon"></div>
+                        <h4>爆炸性增长</h4>
+                        <p>板式网球是欧洲增长最快的运动，年增长率为26%</p>
+                    </div>
+                    <div class="opportunity-item">
+                        <div class="opportunity-icon"></div>
+                        <h4>未开发的技术</h4>
+                        <p>市场缺乏先进的分析和指标技术解决方案</p>
+                    </div>
+                    <div class="opportunity-item">
+                        <div class="opportunity-icon"></div>
+                        <h4>特定需求</h4>
+                        <p>2500万玩家需要工具来提高他们的表现</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="market-source">
+                <p><em>来源：全球板式网球报告 - Playtomic & Deloitte (2023)</em></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Competencia y Antecedentes -->
+    <section class="competition-analysis" id="competencia">
+        <div class="container">
+            <h2>竞争与背景</h2>
+            
+            <div class="competition-intro">
+                <div class="unique-position">
+                    <div class="unique-icon"></div>
+                    <h3>独特的市场地位</h3>
+                    <p class="unique-text">
+                        我们的解决方案在<strong>板式网球市场是开创性的</strong>。目前，没有系统能将自动记分牌与性能分析相结合，也没有类似技术的注册专利，这赋予我们<strong>独特的竞争优势</strong>。
+                    </p>
+                </div>
+            </div>
+
+            <div class="competition-section">
+                <h3>间接竞争分析</h3>
+                
+                <div class="competitor-card">
+                    <div class="competitor-header">
+                        <div class="competitor-info">
+                            <h4> Swing App</h4>
+                            <p class="competitor-sport">专为网球设计</p>
+                        </div>
+                        <div class="competitor-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">50万+</span>
+                                <span class="stat-label">注册用户</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">12€</span>
+                                <span class="stat-label">月费</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="competitor-limitations">
+                        <h5> 已识别的限制：</h5>
+                        <ul class="limitations-list">
+                            <li><strong style="color: red;">仅适用于网球，不适用于板式网球</strong></li>
+                            <li>没有集成外部记分牌</li>
+                            <li>游戏过程中需要手机支架</li>
+                            <li>球撞击有掉落风险</li>
+                            <li>因监控设备而中断体验</li>
+                            <li>仅限于移动录制</li>
+                        </ul>
+                        <p style="font-weight: bold; color: green; margin-top: 1em;">目前板式网球没有直接竞争，这代表着独特的市场机会。</p>
+                    </div>
+                    <div class="market-validation">
+                        <div class="validation-icon"></div>
+                        <div class="validation-content">
+                            <h5>市场验证</h5>
+                            <p>拥有超过<strong>50万注册用户</strong>，每月支付12欧元，
+                            Swing证明了对拍类运动分析技术存在<strong>巨大需求</strong>。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+            <div class="competitive-advantages">
+                <h3>我们的竞争优势</h3>
+                
+                <div class="advantages-grid">
+                    <div class="advantage-item innovation">
+                        <div class="advantage-icon"></div>
+                        <h4>板式网球综合解决方案</h4>
+                        <p>第一个也是唯一一个结合了指标分析和自动记分牌的系统，专为这项运动设计。</p>
+                    </div>
+
+                    <div class="advantage-item hardware">
+                        <div class="advantage-icon"></div>
+                        <h4>专用且坚固的硬件</h4>
+                        <p>与应用程序不同，我们的系统不依赖于用户脆弱的手机，确保耐用性和不间断的体验。</p>
+                    </div>
+
+                    <div class="advantage-item realtime">
+                        <div class="advantage-icon"></div>
+                        <h4>实时自动化</h4>
+                        <p>记分牌和数据分析都自主运行，让玩家只专注于比赛。</p>
+                    </div>
+
+                    <div class="advantage-item patent">
+                        <div class="advantage-icon"></div>
+                        <h4>专利潜力</h4>
+                        <p>我们技术的原创性使我们能够保护我们的创新并引领市场。</p>
+                    </div>
+
+                    <div class="advantage-item integration">
+                        <div class="advantage-icon"></div>
+                        <h4>集成技术生态系统</h4>
+                        <p>硬件（摄像头、屏幕、传感器）和软件（AI）完美协同，提供卓越性能。</p>
+                    </div>
+
+                    <div class="advantage-item experience">
+                        <div class="advantage-icon"></div>
+                        <h4>卓越的用户体验</h4>
+                        <p>玩家可以享受比赛，无需担心录制、记分或损坏个人设备。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="market-opportunity-competition">
+                <div class="opportunity-highlight">
+                    <h3> 市场机会</h3>
+                    <div class="opportunity-content">
+                        <p>
+                            一个有限的网球应用程序的成功，每月产生<strong>600万欧元</strong>，验证了需求。
+                            我们提供板式网球的综合解决方案，其潜力<strong>呈指数级增长</strong>，考虑到：
+                        </p>
+                        <ul class="opportunity-factors">
+                            <li>板式网球的增长：每年26%，而网球停滞不前。</li>
+                            <li>全球2500万板式网球玩家市场。</li>
+                            <li>缺乏专门针对板式网球的技术解决方案。</li>
+                            <li>我们的技术更优越，提供完整的用户体验。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Estrategia de Marketing -->
+    <section class="marketing-strategy" id="marketing">
+        <div class="container">
+            <h2>营销策略</h2>
+            
+            <div class="market-overview">
+                <div class="global-reach">
+                    <h3> 市场全球覆盖</h3>
+                    <p class="market-intro-text">
+                        面对如此广阔且没有直接竞争的市场，我们拥有独特的机会
+                        战略性地选择在全球扩张的起点。
+                    </p>
+                </div>
+            </div>
+
+            <div class="expansion-phases">
+                <h3>战略扩张阶段</h3>
+                
+                <!-- Fase 1: Mercados Premium -->
+                <div class="phase-card phase-1">
+                    <div class="phase-header">
+                        <div class="phase-number">1</div>
+                        <div class="phase-info">
+                            <h4>阶段1：全球高端市场</h4>
+                            <p class="phase-description">在独家高购买力中心推出。</p>
+                        </div>
+                    </div>
+                    
+                    <div class="target-cities">
+                        <div class="city-item">
+                            <div class="city-icon"></div>
+                            <div class="city-name">纽约</div>
+                            <div class="city-type">高端中心</div>
+                        </div>
+                        <div class="city-item">
+                            <div class="city-icon"></div>
+                            <div class="city-name">迪拜</div>
+                            <div class="city-type">奢侈品市场</div>
+                        </div>
+                        <div class="city-item">
+                            <div class="city-icon"></div>
+                            <div class="city-name">新加坡</div>
+                            <div class="city-type">科技中心</div>
+                        </div>
+                    </div>
+                    
+                    <div class="phase-benefits">
+                        <h5>战略优势：</h5>
+                        <ul>
+                            <li>用户购买力高</li>
+                            <li>中心愿意为创新付费</li>
+                            <li>高端营销和独家性</li>
+                            <li>创造成功案例</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Fase 2: Suecia -->
+                <div class="phase-card phase-2">
+                    <div class="phase-header">
+                        <div class="phase-number">2</div>
+                        <div class="phase-info">
+                            <h4>阶段2：瑞典市场整合</h4>
+                            <p class="phase-description">渗透全球第二大市场。</p>
+                        </div>
+                    </div>
+                    
+                    <div class="sweden-stats">
+                        <div class="sweden-stat">
+                            <div class="stat-number">5,000+</div>
+                            <div class="stat-label">板式网球场</div>
+                        </div>
+                        <div class="sweden-stat">
+                            <div class="stat-number">3,000-4,000€</div>
+                            <div class="stat-label">平均工资</div>
+                        </div>
+                        <div class="sweden-stat">
+                            <div class="stat-number">高</div>
+                            <div class="stat-label">偿付能力</div>
+                        </div>
+                    </div>
+                    
+                    <div class="sweden-advantage">
+                        <h5> 为什么选择瑞典：</h5>
+                        <ul>
+                            <li>令人惊讶的北欧板式网球爱好者</li>
+                            <li>高购买力（平均工资3,000-4,000欧元）</li>
+                            <li>高额高级订阅的可能性</li>
+                            <li>成熟稳定的市场</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Fase 3: España -->
+                <div class="phase-card phase-3">
+                    <div class="phase-header">
+                        <div class="phase-number">3</div>
+                        <div class="phase-info">
+                            <h4>阶段3：西班牙市场扩张</h4>
+                            <p class="phase-description">调整商业模式以适应大众市场。</p>
+                        </div>
+                    </div>
+                    
+                    <div class="spain-strategy">
+                        <div class="spain-challenge">
+                            <h5> 战略挑战：</h5>
+                            <p>许多潜在买家，但经济更有限，需要差异化战略</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modelo de Precios -->
+            <div class="pricing-strategy">
+                <h3>高端市场定价模型</h3>
+                
+                <div class="pricing-overview">
+                    <div class="cost-breakdown">
+                        <div class="cost-item">
+                            <span class="cost-label">制造和分销</span>
+                            <span class="cost-value">250€</span>
+                        </div>
+                        <div class="cost-item">
+                            <span class="cost-label">销售价格</span>
+                            <span class="cost-value">500€ - 2,500€</span>
+                        </div>
+                        <div class="cost-item">
+                            <span class="cost-label">月费</span>
+                            <span class="cost-value">0€ - 50€</span>
+                        </div>
+                        <div class="cost-item">
+                            <span class="cost-label">高级用户</span>
+                            <span class="cost-value">9€/月</span>
+                        </div>
+                    </div>
+                    
+                    <div class="user-projections">
+                        <div class="projection-item">
+                            <span class="projection-label">每球场每月独立用户</span>
+                            <span class="projection-value">20</span>
+                        </div>
+                        <div class="projection-item">
+                            <span class="projection-label">潜在高级用户</span>
+                            <span class="projection-value">4-20</span>
+                        </div>
+                        <div class="projection-item">
+                            <span class="projection-label">摊销</span>
+                            <span class="projection-value">即时</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tablas de Proyecciones -->
+                <div class="revenue-projections">
+                    <div class="projection-table">
+                        <h4> 无月费（售价2,500€）</h4>
+                        <div class="table-container">
+                            <table class="revenue-table">
+                                <thead>
+                                    <tr>
+                                        <th>年份</th>
+                                        <th>销售额</th>
+                                        <th>8位高级用户</th>
+                                        <th>年度总计</th>
+                                        <th>累计</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td>2,500€</td>
+                                        <td>864€</td>
+                                        <td>3,364€</td>
+                                        <td>3,364€</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td>-</td>
+                                        <td>1,728€</td>
+                                        <td>1,728€</td>
+                                        <td>5,092€</td>
+                                    </tr>
+                                    <tr>
+                                        <td>3</td>
+                                        <td>-</td>
+                                        <td>1,728€</td>
+                                        <td>1,728€</td>
+                                        <td>6,820€</td>
+                                    </tr>
+                                    <tr class="highlight">
+                                        <td>5</td>
+                                        <td>-</td>
+                                        <td>1,728€</td>
+                                        <td>1,728€</td>
+                                        <td><strong>10,276€</strong></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="projection-table">
+                        <h4> 有月费（售价500€ + 50€/月）</h4>
+                        <div class="table-container">
+                            <table class="revenue-table">
+                                <thead>
+                                    <tr>
+                                        <th>年份</th>
+                                        <th>销售额</th>
+                                        <th>年费</th>
+                                        <th>8位高级用户</th>
+                                        <th>年度总计</th>
+                                        <th>累计</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td>500€</td>
+                                        <td>600€</td>
+                                        <td>864€</td>
+                                        <td>1,964€</td>
+                                        <td>1,964€</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td>-</td>
+                                        <td>600€</td>
+                                        <td>1,728€</td>
+                                        <td>2,328€</td>
+                                        <td>4,292€</td>
+                                    </tr>
+                                    <tr>
+                                        <td>3</td>
+                                        <td>-</td>
+                                        <td>600€</td>
+                                        <td>1,728€</td>
+                                        <td>2,328€</td>
+                                        <td>6,620€</td>
+                                    </tr>
+                                    <tr class="highlight">
+                                        <td>5</td>
+                                        <td>-</td>
+                                        <td>600€</td>
+                                        <td>1,728€</td>
+                                        <td>2,328€</td>
+                                        <td><strong>11,276€</strong></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plan de Remarketing -->
+            <div class="remarketing-plan">
+                <div class="remarketing-card">
+                    <h3>战略再营销计划</h3>
+                    <div class="remarketing-content">
+                        <p>
+                            为了最大化转化率，我们将为未完成购买的潜在客户提供<strong>25%的折扣</strong>，
+                            同时保持有吸引力且高于西班牙市场的利润率。
+                        </p>
+                        <div class="remarketing-benefit">
+                            <div class="benefit-icon"></div>
+                            <div class="benefit-text">
+                                <strong>优势：</strong>此策略使我们能够在不牺牲高购买力市场盈利能力的情况下，
+                                确保销售并优化商业周期。
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Estrategia España y Resto del Mundo -->
+            <div class="spain-world-strategy">
+                <h3>西班牙和新兴市场定价模型</h3>
+                
+                <!-- Comparación Visual de Mercados -->
+                <div class="comparison-chart">
+                    <div class="comparison-item">
+                        <div class="comparison-title">瑞典 - 高端</div>
+                        <div class="counter-wrapper">
+                            <div class="animated-counter" data-target="2500">0</div>
+                            <small>€ 产品价格</small>
+                        </div>
+                        <div class="comparison-bar">
+                            <div class="comparison-fill" data-width="100" style="width: 0%;"></div>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-label">
+                                <span class="progress-title">利润率</span>
+                                <span class="progress-value">90%</span>
+                            </div>
+                            <div class="progress-bar" data-progress="90" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="comparison-item">
+                        <div class="comparison-title">西班牙 - 大众</div>
+                        <div class="counter-wrapper">
+                            <div class="animated-counter" data-target="99">0</div>
+                            <small>€ 产品价格</small>
+                        </div>
+                        <div class="comparison-bar">
+                            <div class="comparison-fill" data-width="25" style="width: 0%;"></div>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-label">
+                                <span class="progress-title">月费</span>
+                                <span class="progress-value">15€</span>
+                            </div>
+                            <div class="progress-bar" data-progress="60" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="comparison-item">
+                        <div class="comparison-title">潜在收入</div>
+                        <div class="donut-chart">
+                            <svg>
+                                <circle class="bg-circle" cx="100" cy="100" r="80" fill="none" stroke="rgba(0,0,0,0.3)" stroke-width="15"></circle>
+                                <circle class="donut-segment segment-1" cx="100" cy="100" r="80" data-percentage="45" stroke-dasharray="0 502"></circle>
+                                <circle class="donut-segment segment-2" cx="100" cy="100" r="80" data-percentage="35" stroke-dasharray="0 502"></circle>
+                                <circle class="donut-segment segment-3" cx="100" cy="100" r="80" data-percentage="20" stroke-dasharray="0 502"></circle>
+                            </svg>
+                            <div class="donut-center">
+                                <div class="donut-title">分布</div>
+                                <div class="donut-value">100%</div>
+                            </div>
+                        </div>
+                        <div style="font-size: 0.8rem; color: var(--gris-claro);">
+                            <div style="color: var(--verde-padel);">■ 瑞典 45%</div>
+                            <div style="color: var(--verde-oscuro);">■ 西班牙 35%</div>
+                            <div style="color: var(--oro);">■ 其他 20%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mass-market-intro">
+                    <div class="strategy-highlight">
+                        <h4> 大众销售策略</h4>
+                        <p>
+                            为了促进大众销售，产品以<strong>极具吸引力的价格</strong>出售
+                            （生产成本的50%），同时要求客户支付<strong>15欧元的月费</strong>。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="spain-pricing-model">
+                    <div class="spain-cost-breakdown">
+                        <div class="spain-cost-item">
+                            <span class="cost-label">制造和分销</span>
+                            <span class="cost-value">200€</span>
+                        </div>
+                        <div class="spain-cost-item highlight-price">
+                            <span class="cost-label">销售价格</span>
+                            <span class="cost-value">99€</span>
+                            <span class="cost-note">成本的50%</span>
+                        </div>
+                        <div class="spain-cost-item">
+                            <span class="cost-label">月费</span>
+                            <span class="cost-value">15€</span>
+                        </div>
+                        <div class="spain-cost-item">
+                            <span class="cost-label">摊销</span>
+                            <span class="cost-value">第7个月</span>
+                        </div>
+                        <div class="spain-cost-item">
+                            <span class="cost-label">高级用户</span>
+                            <span class="cost-value">3-4€/月</span>
+                        </div>
+                    </div>
+
+                    <div class="spain-projections">
+                        <div class="projection-item">
+                            <span class="projection-label">每球场每月独立用户</span>
+                            <span class="projection-value">20</span>
+                        </div>
+                        <div class="projection-item">
+                            <span class="projection-label">潜在高级用户</span>
+                            <span class="projection-value">4-20</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tabla Individual -->
+                <div class="spain-revenue-table">
+                    <h4> 每台设备收益</h4>
+                    <div class="table-container">
+                        <table class="revenue-table spain-table">
+                            <thead>
+                                <tr>
+                                    <th>概念</th>
+                                    <th>第1年</th>
+                                    <th>第2年</th>
+                                    <th>第3年</th>
+                                    <th>第4年</th>
+                                    <th>第5年</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>月费</strong></td>
+                                    <td>75€</td>
+                                    <td>180€</td>
+                                    <td>180€</td>
+                                    <td>180€</td>
+                                    <td>180€</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>8位高级用户</strong></td>
+                                    <td>288€</td>
+                                    <td>576€</td>
+                                    <td>864€</td>
+                                    <td>1,152€</td>
+                                    <td>1,440€</td>
+                                </tr>
+                                <tr class="total-row">
+                                    <td><strong>年度总计</strong></td>
+                                    <td><strong>363€</strong></td>
+                                    <td><strong>756€</strong></td>
+                                    <td><strong>1,044€</strong></td>
+                                    <td><strong>1,332€</strong></td>
+                                    <td><strong>1,620€</strong></td>
+                                </tr>
+                                <tr class="highlight">
+                                    <td><strong>累计</strong></td>
+                                    <td><strong>363€</strong></td>
+                                    <td><strong>1,119€</strong></td>
+                                    <td><strong>2,163€</strong></td>
+                                    <td><strong>3,495€</strong></td>
+                                    <td><strong>5,115€</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="amortization-note">
+                        <p><strong> 分析：</strong>从第7个月开始，设备完全摊销。
+                        从第2年开始，由于前7期分期付款的摊销，收益趋于稳定。</p>
+                    </div>
+                </div>
+
+                <!-- Tabla Escalabilidad -->
+                <div class="scalability-projections">
+                    <h4> 可扩展性预测</h4>
+                    <div class="table-container">
+                        <table class="revenue-table scalability-table">
+                            <thead>
+                                <tr>
+                                    <th>设备数量</th>
+                                    <th>第1年</th>
+                                    <th>第2年</th>
+                                    <th>第3年</th>
+                                    <th>第4年</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>100</strong></td>
+                                    <td>36,300€</td>
+                                    <td>119,400€</td>
+                                    <td>249,300€</td>
+                                    <td>426,000€</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>200</strong></td>
+                                    <td>72,600€</td>
+                                    <td>238,800€</td>
+                                    <td>498,600€</td>
+                                    <td>852,000€</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>500</strong></td>
+                                    <td>181,500€</td>
+                                    <td>597,000€</td>
+                                    <td>1,246,500€</td>
+                                    <td>2,130,000€</td>
+                                </tr>
+                                <tr class="highlight">
+                                    <td><strong>1,000</strong></td>
+                                    <td><strong>363,000€</strong></td>
+                                    <td><strong>1,194,000€</strong></td>
+                                    <td><strong>2,493,000€</strong></td>
+                                    <td><strong>4,260,000€</strong></td>
+                                </tr>
+                                <tr class="mega-highlight">
+                                    <td><strong>10,000</strong></td>
+                                    <td><strong>3,630,000€</strong></td>
+                                    <td><strong>11,940,000€</strong></td>
+                                    <td><strong>24,930,000€</strong></td>
+                                    <td><strong>42,600,000€</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="market-stabilization">
+                    <div class="stabilization-insight">
+                        <h4> 关键洞察</h4>
+                        <p>
+                            该表显示，<strong>从第二年开始，收益完全稳定</strong>，
+                            这是由于设备在前7期分期付款中摊销，
+                            从而产生可预测且可扩展的收入流。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Previsión Evolución Unidades Vendidas -->
+            <div class="sales-forecast">
+                <h3> 销售单位预测</h3>
+                
+                <!-- Suecia -->
+                <div class="country-forecast sweden-forecast">
+                    <div class="country-header">
+                        <h4> 瑞典 - 高端阶段</h4>
+                        <p class="country-description">高偿付能力市场，拥有5,000+球场</p>
+                    </div>
+
+                    <div class="monthly-progression">
+                        <div class="progression-table">
+                            <div class="table-container">
+                                <table class="forecast-table sweden-table">
+                                    <thead>
+                                        <tr>
+                                            <th>月份</th>
+                                            <th>1</th>
+                                            <th>2</th>
+                                            <th>3</th>
+                                            <th>4</th>
+                                            <th>5</th>
+                                            <th>6</th>
+                                            <th>7</th>
+                                            <th>8</th>
+                                            <th>9</th>
+                                            <th>10</th>
+                                            <th>11</th>
+                                            <th>12</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr class="highlight">
+                                            <td><strong>单位</strong></td>
+                                            <td>0</td>
+                                            <td>10</td>
+                                            <td>30</td>
+                                            <td>60</td>
+                                            <td>100</td>
+                                            <td>150</td>
+                                            <td>210</td>
+                                            <td class="milestone">260</td>
+                                            <td>340</td>
+                                            <td>370</td>
+                                            <td>380</td>
+                                            <td class="year-end">400</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Gráfico de Evolución Mensual Suecia -->
+                        <div class="bar-chart">
+                            <div class="bar" data-value="0" data-height="0" style="height: 0%;">
+                                <div class="bar-label">第1个月</div>
+                            </div>
+                            <div class="bar" data-value="10" data-height="15" style="height: 15%;">
+                                <div class="bar-label">第2个月</div>
+                            </div>
+                            <div class="bar" data-value="30" data-height="25" style="height: 25%;">
+                                <div class="bar-label">第3个月</div>
+                            </div>
+                            <div class="bar" data-value="60" data-height="40" style="height: 40%;">
+                                <div class="bar-label">第4个月</div>
+                            </div>
+                            <div class="bar" data-value="100" data-height="55" style="height: 55%;">
+                                <div class="bar-label">第5个月</div>
+                            </div>
+                            <div class="bar" data-value="150" data-height="70" style="height: 70%;">
+                                <div class="bar-label">第6个月</div>
+                            </div>
+                            <div class="bar" data-value="210" data-height="85" style="height: 85%;">
+                                <div class="bar-label">第7个月</div>
+                            </div>
+                            <div class="bar" data-value="260" data-height="100" style="height: 100%;">
+                                <div class="bar-label">第8个月</div>
+                            </div>
+                        </div>
+
+                        <div class="sweden-metrics">
+                            <div class="metric-card">
+                                <div class="metric-icon"></div>
+                                <div class="metric-content">
+                                    <div class="circular-progress">
+                                        <svg>
+                                            <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                            <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="8"></circle>
+                                        </svg>
+                                        <div class="percentage">8%</div>
+                                    </div>
+                                    <div class="counter-wrapper">
+                                        <div class="animated-counter" data-target="8">0</div>
+                                        <small>% 已处理球场</small>
+                                    </div>
+                                    <div class="metric-label">已处理球场</div>
+                                    <div class="metric-note">第一年 - 垄断 + 偿付能力</div>
+                                    <div class="progress-container">
+                                        <div class="progress-label">
+                                            <span class="progress-title">5,000个球场中</span>
+                                            <span class="progress-value">400个单位</span>
+                                        </div>
+                                        <div class="progress-bar" data-progress="8" style="width: 0%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="metric-card milestone-card">
+                                <div class="metric-icon"></div>
+                                <div class="metric-content">
+                                    <div class="circular-progress">
+                                        <svg>
+                                            <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                            <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="67"></circle>
+                                        </svg>
+                                        <div class="percentage">67%</div>
+                                    </div>
+                                    <div class="counter-wrapper">
+                                        <div class="animated-counter" data-target="140000">0</div>
+                                        <small>€ 第8个月销售额</small>
+                                    </div>
+                                    <div class="metric-label">第8个月销售额</div>
+                                    <div class="metric-note">扩张时机</div>
+                                    <div class="progress-container">
+                                        <div class="progress-label">
+                                            <span class="progress-title">目标时间线</span>
+                                            <span class="progress-value">✓ 已达成</span>
+                                        </div>
+                                        <div class="progress-bar" data-progress="100" style="width: 0%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="metric-card">
+                                <div class="metric-icon"></div>
+                                <div class="metric-content">
+                                    <div class="circular-progress">
+                                        <svg>
+                                            <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                            <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="75"></circle>
+                                        </svg>
+                                        <div class="percentage">75%</div>
+                                    </div>
+                                    <div class="counter-wrapper">
+                                        <div class="animated-counter" data-target="30000">0</div>
+                                        <small>€ 每月高级收入</small>
+                                    </div>
+                                    <div class="metric-label">每月高级收入</div>
+                                    <div class="metric-note">每球场4位高级用户</div>
+                                    <div class="progress-container">
+                                        <div class="progress-label">
+                                            <span class="progress-title">高级渗透率</span>
+                                            <span class="progress-value">20%</span>
+                                        </div>
+                                        <div class="progress-bar" data-progress="20" style="width: 0%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="expansion-trigger">
+                            <div class="trigger-content">
+                                <h5> 转折点 - 第8个月</h5>
+                                <p>凭借这些收入，将启动<strong>大众销售的最后阶段</strong>，包括：</p>
+                                <ul>
+                                    <li> 更大的工厂</li>
+                                    <li> 更多员工和销售人员</li>
+                                    <li> 西班牙电视台营销计划</li>
+                                    <li> Canal Sur新闻报道</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- España y Resto del Mundo -->
+                <div class="country-forecast global-forecast">
+                    <div class="country-header">
+                        <h4> 西班牙、阿根廷、意大利和世界其他地区</h4>
+                        <p class="country-description">大众市场，采用可负担的月费策略</p>
+                    </div>
+
+                    <div class="monthly-progression">
+                        <div class="progression-table">
+                            <div class="table-container">
+                                <table class="forecast-table global-table">
+                                    <thead>
+                                        <tr>
+                                            <th>月份</th>
+                                            <th>1</th>
+                                            <th>2</th>
+                                            <th>3</th>
+                                            <th>4</th>
+                                            <th>5</th>
+                                            <th>6</th>
+                                            <th>7</th>
+                                            <th>8</th>
+                                            <th>9</th>
+                                            <th>10</th>
+                                            <th>11</th>
+                                            <th>12</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr class="highlight">
+                                            <td><strong>单位</strong></td>
+                                            <td>50</td>
+                                            <td>150</td>
+                                            <td>300</td>
+                                            <td>500</td>
+                                            <td>700</td>
+                                            <td>1,100</td>
+                                            <td>1,500</td>
+                                            <td>1,800</td>
+                                            <td>2,100</td>
+                                            <td>2,600</td>
+                                            <td>3,000</td>
+                                            <td class="year-end">3,500</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Gráfico de Evolución Mensual Global -->
+                        <div class="bar-chart">
+                            <div class="bar" data-value="50" data-height="8" style="height: 8%;">
+                                <div class="bar-label">第1个月</div>
+                            </div>
+                            <div class="bar" data-value="150" data-height="15" style="height: 15%;">
+                                <div class="bar-label">第2个月</div>
+                            </div>
+                            <div class="bar" data-value="300" data-height="25" style="height: 25%;">
+                                <div class="bar-label">第3个月</div>
+                            </div>
+                            <div class="bar" data-value="500" data-height="35" style="height: 35%;">
+                                <div class="bar-label">第4-6个月</div>
+                            </div>
+                            <div class="bar" data-value="1100" data-height="60" style="height: 60%;">
+                                <div class="bar-label">第6-8个月</div>
+                            </div>
+                            <div class="bar" data-value="2100" data-height="80" style="height: 80%;">
+                                <div class="bar-label">第9-10个月</div>
+                            </div>
+                            <div class="bar" data-value="3500" data-height="100" style="height: 100%;">
+                                <div class="bar-label">第12个月</div>
+                            </div>
+                        </div>
+
+                        <!-- Gráfico de Distribución por Países -->
+                        <div class="comparison-chart">
+                            <div class="comparison-item">
+                                <div class="comparison-title">西班牙</div>
+                                <div class="counter-wrapper">
+                                    <div class="animated-counter" data-target="2100">0</div>
+                                    <small>第1年单位</small>
+                                </div>
+                                <div class="circular-progress">
+                                    <svg>
+                                        <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                        <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="60"></circle>
+                                    </svg>
+                                    <div class="percentage">60%</div>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-label">
+                                        <span class="progress-title">占全球总数</span>
+                                        <span class="progress-value">60%</span>
+                                    </div>
+                                    <div class="progress-bar" data-progress="60" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="comparison-item">
+                                <div class="comparison-title">阿根廷</div>
+                                <div class="counter-wrapper">
+                                    <div class="animated-counter" data-target="700">0</div>
+                                    <small>第1年单位</small>
+                                </div>
+                                <div class="circular-progress">
+                                    <svg>
+                                        <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                        <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="20"></circle>
+                                    </svg>
+                                    <div class="percentage">20%</div>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-label">
+                                        <span class="progress-title">占全球总数</span>
+                                        <span class="progress-value">20%</span>
+                                    </div>
+                                    <div class="progress-bar" data-progress="20" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="comparison-item">
+                                <div class="comparison-title">意大利 + 其他</div>
+                                <div class="counter-wrapper">
+                                    <div class="animated-counter" data-target="700">0</div>
+                                    <small>第1年单位</small>
+                                </div>
+                                <div class="circular-progress">
+                                    <svg>
+                                        <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                        <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="20"></circle>
+                                    </svg>
+                                    <div class="percentage">20%</div>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-label">
+                                        <span class="progress-title">占全球总数</span>
+                                        <span class="progress-value">20%</span>
+                                    </div>
+                                    <div class="progress-bar" data-progress="20" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="global-metrics">
+                            <div class="metric-card">
+                                <div class="metric-icon"></div>
+                                <div class="metric-content">
+                                    <div class="circular-progress">
+                                        <svg>
+                                            <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                            <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="6"></circle>
+                                        </svg>
+                                        <div class="percentage">6%</div>
+                                    </div>
+                                    <div class="counter-wrapper">
+                                        <div class="animated-counter" data-target="6">0</div>
+                                        <small>% 已处理球场</small>
+                                    </div>
+                                    <div class="metric-label">已处理球场</div>
+                                    <div class="metric-note">第一年 - 新颖性 + 可负担的月费</div>
+                                    <div class="progress-container">
+                                        <div class="progress-label">
+                                            <span class="progress-title">60,000个球场中</span>
+                                            <span class="progress-value">3,500个单位</span>
+                                        </div>
+                                        <div class="progress-bar" data-progress="6" style="width: 0%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="metric-card">
+                                <div class="metric-icon"></div>
+                                <div class="metric-content">
+                                    <div class="circular-progress">
+                                        <svg>
+                                            <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                            <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="35"></circle>
+                                        </svg>
+                                        <div class="percentage">35%</div>
+                                    </div>
+                                    <div class="counter-wrapper">
+                                        <div class="animated-counter" data-target="200000">0</div>
+                                        <small>€ 设备收益</small>
+                                    </div>
+                                    <div class="metric-label">设备收益</div>
+                                    <div class="metric-note">月费 + 维护</div>
+                                    <div class="progress-container">
+                                        <div class="progress-label">
+                                            <span class="progress-title">与高端市场利润率相比</span>
+                                            <span class="progress-value">35%</span>
+                                        </div>
+                                        <div class="progress-bar" data-progress="35" style="width: 0%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="metric-card">
+                                <div class="metric-icon"></div>
+                                <div class="metric-content">
+                                    <div class="circular-progress">
+                                        <svg>
+                                            <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                            <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="85"></circle>
+                                        </svg>
+                                        <div class="percentage">85%</div>
+                                    </div>
+                                    <div class="counter-wrapper">
+                                        <div class="animated-counter" data-target="375000">0</div>
+                                        <small>€ 每月高级收入</small>
+                                    </div>
+                                    <div class="metric-label">每月高级收入</div>
+                                    <div class="metric-note">每球场4位高级用户</div>
+                                    <div class="progress-container">
+                                        <div class="progress-label">
+                                            <span class="progress-title">最大潜力</span>
+                                            <span class="progress-value">50万€/月</span>
+                                        </div>
+                                        <div class="progress-bar" data-progress="75" style="width: 0%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="annual-projection">
+                            <div class="projection-highlight">
+                                <h5> 年度总预测</h5>
+                                
+                                <!-- Gráfico de Ingresos Combinados -->
+                                <div class="donut-chart">
+                                    <svg>
+                                        <circle class="bg-circle" cx="100" cy="100" r="80" fill="none" stroke="rgba(0,0,0,0.3)" stroke-width="20"></circle>
+                                        <circle class="donut-segment segment-1" cx="100" cy="100" r="80" data-percentage="55" stroke-dasharray="0 502"></circle>
+                                        <circle class="donut-segment segment-2" cx="100" cy="100" r="80" data-percentage="30" stroke-dasharray="0 502"></circle>
+                                        <circle class="donut-segment segment-3" cx="100" cy="100" r="80" data-percentage="15" stroke-dasharray="0 502"></circle>
+                                    </svg>
+                                    <div class="donut-center">
+                                        <div class="donut-title">年度总计</div>
+                                        <div class="donut-value">4.7M€</div>
+                                    </div>
+                                </div>
+                                
+                                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2rem 0; font-size: 0.9rem;">
+                                    <div style="text-align: center; color: var(--verde-padel);">
+                                        <div style="font-size: 2rem; font-weight: bold;">55%</div>
+                                        <div>设备销售</div>
+                                        <div style="font-size: 0.8rem; opacity: 0.8;">260万€</div>
+                                    </div>
+                                    <div style="text-align: center; color: var(--verde-oscuro);">
+                                        <div style="font-size: 2rem; font-weight: bold;">30%</div>
+                                        <div>月费</div>
+                                        <div style="font-size: 0.8rem; opacity: 0.8;">140万€</div>
+                                    </div>
+                                    <div style="text-align: center; color: var(--oro);">
+                                        <div style="font-size: 2rem; font-weight: bold;">15%</div>
+                                        <div>高级订阅</div>
+                                        <div style="font-size: 0.8rem; opacity: 0.8;">70万€</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="projection-stats">
+                                    <div class="projection-stat mega">
+                                        <div class="circular-progress">
+                                            <svg>
+                                                <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                                <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="100"></circle>
+                                            </svg>
+                                            <div class="percentage">100%</div>
+                                        </div>
+                                        <div class="counter-wrapper">
+                                            <div class="animated-counter" data-target="4700000">0</div>
+                                            <small>€ 年度总收入</small>
+                                        </div>
+                                        <div class="stat-label">年度总收入</div>
+                                        <div class="progress-container">
+                                            <span class="progress-title">目标达成</span>
+                                            <span class="progress-value">✓ 100%</span>
+                                        </div>
+                                        <div class="progress-bar" data-progress="100" style="width: 0%;"></div>
+                                    </div>
+                                    <div class="projection-stat">
+                                        <div class="circular-progress">
+                                            <svg>
+                                                <circle class="bg-circle" cx="60" cy="60" r="50"></circle>
+                                                <circle class="progress-circle" cx="60" cy="60" r="50" data-percentage="85"></circle>
+                                            </svg>
+                                            <div class="percentage">85%</div>
+                                        </div>
+                                        <div class="counter-wrapper">
+                                            <div class="animated-counter" data-target="400000">0</div>
+                                            <small>€ 月收入</small>
+                                        </div>
+                                        <div class="stat-label">月收入</div>
+                                        <div class="stat-note">不包括瑞典</div>
+                                        <div class="progress-container">
+                                            <span class="progress-title">与月目标相比</span>
+                                            <span class="progress-value">85%</span>
+                                        </div>
+                                        <div class="progress-bar" data-progress="85" style="width: 0%;"></div>
+                                    </div>
+                                </div>
+                                <div class="projection-note">
+                                    <p><strong>注意：</strong>这些数字不包括瑞典的月费和高级订阅，
+                                    这将显著增加总收入。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Inversión Inicial y Gastos -->
+            
+        </div>
+    </section>
+
+    <!-- Sección APP -->
+    <section class="app-section" id="app">
+        <div class="container">
+            <h2>我们的APP</h2>
+            <div class="app-showcase">
+                <div class="mobile-frame">
+                    <div class="mobile-screen">
+                        <div class="app-content">
+                            <div class="url-bar">www.padelworld.com</div>
+                            <div class="app-header">
+                                <span class="center-name">CENTRO be ok</span>
+                                <div class="qr-placeholder"></div>
+                            </div>
+                            <div class="match-info">
+                                <div class="court-name">pista 2</div>
+                                <div class="match-time">hora final 19:03</div>
+                                <div class="serve-instruction">selecciona tu posición de saque</div>
+                            </div>
+                            <div class="players-list">
+                                <div class="player-item">jugador 1 camiseta gris</div>
+                                <div class="player-item">jugador 2 camiseta negra</div>
+                                <div class="player-item">jugador 3 camiseta azul</div>
+                                <div class="player-item">jugador 4 camiseta verde</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="home-button"></div>
+                </div>
+                <div class="app-description">
+                    <h3>直观的界面</h3>
+                    <p>我们的移动应用程序提供卓越的用户体验，允许玩家：</p>
+                    <ul>
+                        <li>选择发球位置</li>
+                        <li>通过T恤颜色识别自己</li>
+                        <li>访问实时统计数据</li>
+                        <li>与摄像系统同步</li>
+                    </ul>
+                    <div style="margin-top: 30px;">
+                        <a href="tutorial-app.html" style="background: var(--verde-padel); color: white; padding: 15px 30px; border-radius: 8px; text-decoration: none; font-weight: bold; display: inline-block; transition: all 0.3s ease;">
+                             查看完整教程 (ES)
+                        </a>
+                        <a href="tutorial-app-zh.html" style="background: var(--verde-padel); color: white; padding: 15px 30px; border-radius: 8px; text-decoration: none; font-weight: bold; display: inline-block; transition: all 0.3s ease; margin-top: 10px;">
+                             查看完整教程 (ZH)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="container">
+            <p>&copy; 2025 PADEL & TECH - 路易斯·米格尔·加西亚。保留所有权利。</p>
+            <p>板式网球人工智能创新</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navegación suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Contador animado
+        function animateCounter(element) {
+            const target = parseInt(element.getAttribute('data-target'));
+            const duration = 2000;
+            const start = Date.now();
+            const startValue = 0;
+
+            function updateCounter() {
+                const elapsed = Date.now() - start;
+                const progress = Math.min(elapsed / duration, 1);
+                
+                // Función de easing
+                const easeOutCubic = 1 - Math.pow(1 - progress, 3);
+                const currentValue = Math.floor(startValue + (target - startValue) * easeOutCubic);
+                
+                // Formatear número
+                if (target >= 1000000) {
+                    element.textContent = (currentValue / 1000000).toFixed(1) + 'M';
+                } else if (target >= 1000) {
+                    element.textContent = (currentValue / 1000).toFixed(target >= 10000 ? 0 : 1) + 'K';
+                } else {
+                    element.textContent = currentValue;
+                }
+
+                if (progress < 1) {
+                    requestAnimationFrame(updateCounter);
+                }
+            }
+
+            updateCounter();
+        }
+
+        // Animar barras de progreso
+        function animateProgressBar(element) {
+            const progress = element.getAttribute('data-progress');
+            setTimeout(() => {
+                element.style.width = progress + '%';
+            }, 200);
+        }
+
+        // Animar círculos de progreso
+        function animateCircularProgress(element) {
+            const percentage = element.getAttribute('data-percentage');
+            const circumference = 2 * Math.PI * 50; // radio = 50
+            const offset = circumference - (percentage / 100) * circumference;
+            
+            setTimeout(() => {
+                element.style.strokeDasharray = `${circumference} ${circumference}`;
+                element.style.strokeDashoffset = offset;
+            }, 300);
+        }
+
+        // Animar gráficos de barras
+        function animateChartBars(container) {
+            const bars = container.querySelectorAll('.bar');
+            bars.forEach((bar, index) => {
+                const height = bar.getAttribute('data-height');
+                setTimeout(() => {
+                    bar.style.height = height + '%';
+                }, index * 200);
+            });
+        }
+
+        // Animar comparaciones
+        function animateComparisons(container) {
+            const fills = container.querySelectorAll('.comparison-fill');
+            fills.forEach((fill, index) => {
+                const width = fill.getAttribute('data-width');
+                setTimeout(() => {
+                    fill.style.width = width + '%';
+                }, index * 300);
+            });
+        }
+
+        // Animar donut charts
+        function animateDonutChart(container) {
+            const segments = container.querySelectorAll('.donut-segment');
+            const circumference = 2 * Math.PI * 80; // radio = 80
+            let cumulativePercentage = 0;
+
+            segments.forEach((segment, index) => {
+                const percentage = parseInt(segment.getAttribute('data-percentage'));
+                const segmentLength = (percentage / 100) * circumference;
+                const offset = circumference - cumulativePercentage * circumference / 100 - segmentLength;
+                
+                setTimeout(() => {
+                    segment.style.strokeDasharray = `${segmentLength} ${circumference}`;
+                    segment.style.strokeDashoffset = -cumulativePercentage * circumference / 100;
+                }, index * 500);
+                
+                cumulativePercentage += percentage;
+            });
+        }
+
+        // Animar timeline
+        function animateTimeline(element) {
+            const progress = element.getAttribute('data-progress');
+            setTimeout(() => {
+                element.style.width = progress + '%';
+            }, 500);
+        }
+
+        // Observer para animaciones cuando el elemento es visible
+        const animationObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in', 'chart-visible');
+                    
+                    // Animar contadores
+                    const counters = entry.target.querySelectorAll('.animated-counter');
+                    counters.forEach(counter => {
+                        if (!counter.classList.contains('animated')) {
+                            counter.classList.add('animated');
+                            animateCounter(counter);
+                        }
+                    });
+
+                    // Animar barras de progreso
+                    const progressBars = entry.target.querySelectorAll('.progress-bar');
+                    progressBars.forEach(bar => {
+                        if (!bar.classList.contains('animated')) {
+                            bar.classList.add('animated');
+                            animateProgressBar(bar);
+                        }
+                    });
+
+                    // Animar círculos de progreso
+                    const circularProgress = entry.target.querySelectorAll('.progress-circle');
+                    circularProgress.forEach(circle => {
+                        if (!circle.classList.contains('animated')) {
+                            circle.classList.add('animated');
+                            animateCircularProgress(circle);
+                        }
+                    });
+
+                    // Animar gráficos de barras
+                    const barCharts = entry.target.querySelectorAll('.bar-chart');
+                    barCharts.forEach(chart => {
+                        if (!chart.classList.contains('animated')) {
+                            chart.classList.add('animated');
+                            animateChartBars(chart);
+                        }
+                    });
+
+                    // Animar comparaciones
+                    const comparisonCharts = entry.target.querySelectorAll('.comparison-chart');
+                    comparisonCharts.forEach(chart => {
+                        if (!chart.classList.contains('animated')) {
+                            chart.classList.add('animated');
+                            animateComparisons(chart);
+                        }
+                    });
+
+                    // Animar donut charts
+                    const donutCharts = entry.target.querySelectorAll('.donut-chart');
+                    donutCharts.forEach(chart => {
+                        if (!chart.classList.contains('animated')) {
+                            chart.classList.add('animated');
+                            animateDonutChart(chart);
+                        }
+                    });
+
+                    // Animar timeline
+                    const timelineFills = entry.target.querySelectorAll('.timeline-fill');
+                    timelineFills.forEach(fill => {
+                        if (!fill.classList.contains('animated')) {
+                            fill.classList.add('animated');
+                            animateTimeline(fill);
+                        }
+                    });
+                }
+            });
+        }, {
+            threshold: 0.2,
+            rootMargin: '0px 0px -100px 0px'
+        });
+
+        // Observar todos los elementos con animaciones
+        document.addEventListener('DOMContentLoaded', () => {
+            const elementsToObserve = document.querySelectorAll(`
+                .market-stats, 
+                .comparison-chart, 
+                .timeline-progress, 
+                .key-metrics,
+                .stat-card,
+                .metric-card,
+                .phase-card,
+                .investment-section,
+                .cash-flow
+            `);
+            
+            elementsToObserve.forEach(el => {
+                animationObserver.observe(el);
+            });
+        });
+
+        // Animación de entrada para elementos generales
+        const generalObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+
+        // Observar elementos para animación general
+        document.querySelectorAll('.tech-section, .image-item, .features-list').forEach(el => {
+            generalObserver.observe(el);
+        });
+
+        // Sticky Navigation y Active Section Highlighting
+        const nav = document.querySelector('nav');
+        const navLinks = document.querySelectorAll('nav a[href^="#"]');
+        const sections = document.querySelectorAll('section[id]');
+
+        // Hacer el nav sticky al hacer scroll
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+
+            // Spy menu manual como alternativa
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                const sectionHeight = section.offsetHeight;
+                
+                if (sectionTop <= 120 && sectionTop + sectionHeight > 120) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            // Actualizar links activos
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Intersection Observer como respaldo
+        const sectionObserver = new IntersectionObserver((entries) => {
+            let maxRatio = 0;
+            let activeSection = null;
+
+            entries.forEach(entry => {
+                if (entry.intersectionRatio > maxRatio) {
+                    maxRatio = entry.intersectionRatio;
+                    activeSection = entry.target;
+                }
+            });
+
+            if (activeSection) {
+                const sectionId = activeSection.getAttribute('id');
+                const navLink = document.querySelector(`nav a[href="#${sectionId}"]`);
+                
+                navLinks.forEach(link => link.classList.remove('active'));
+                if (navLink) {
+                    navLink.classList.add('active');
+                }
+            }
+        }, {
+            threshold: [0.1, 0.25, 0.5, 0.75],
+            rootMargin: '-80px 0px -20% 0px'
+        });
+
+        // Observar todas las secciones
+        sections.forEach(section => {
+            sectionObserver.observe(section);
+        });
+
+        // Smooth scroll para los links del nav
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                
+                if (targetSection) {
+                    const offsetTop = targetSection.offsetTop - 80; // Ajuste para el nav fijo
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

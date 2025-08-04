@@ -1,0 +1,1662 @@
+/* Estilos específicos para el tutorial con tema PadelTech */
+.tutorial-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--negro-azulado) 0%, var(--gris-grafito) 100%);
+    padding: 50px 0;
+    position: relative;
+}
+
+.tutorial-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at center, rgba(0, 196, 124, 0.1) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* Animaciones PadelTech */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes shimmer {
+    0% { background-position: -200% center; }
+    100% { background-position: 200% center; }
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(0, 196, 124, 0.4);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(0, 196, 124, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(0, 196, 124, 0);
+    }
+}
+
+@keyframes pulse-gentle {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+@keyframes glowPulse {
+    0% { box-shadow: 0 0 15px rgba(0, 196, 124, 0.3); }
+    50% { box-shadow: 0 0 30px rgba(0, 196, 124, 0.6); }
+    100% { box-shadow: 0 0 15px rgba(0, 196, 124, 0.3); }
+}
+
+.tutorial-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.tutorial-header h1 {
+    font-size: 3rem;
+    color: var(--verde-padel);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px rgba(0, 196, 124, 0.3),
+                 2px 2px 4px rgba(0, 0, 0, 0.5);
+    animation: fadeInUp 1s ease-out;
+    background: linear-gradient(45deg, var(--verde-padel), var(--oro));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.tutorial-header p {
+    font-size: 1.2rem;
+    color: var(--gris-claro);
+    animation: fadeInUp 1s ease-out 0.2s both;
+    opacity: 0.9;
+}
+
+.tutorial-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    align-items: start;
+}
+
+.mobile-tutorial {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: translateX(-30px);
+}
+
+.tutorial-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: -15px;
+    background: linear-gradient(135deg, rgba(28, 28, 30, 0.95), rgba(0, 196, 124, 0.1));
+    padding: 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(0, 196, 124, 0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4),
+                0 0 20px rgba(0, 196, 124, 0.2);
+    position: relative;
+    z-index: 5;
+    min-height: 60px;
+    transition: all 0.3s ease;
+    animation: fadeInUp 1s ease-out 0.6s both;
+}
+
+.tutorial-controls:hover {
+    border-color: rgba(0, 196, 124, 0.5);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5),
+                0 0 30px rgba(0, 196, 124, 0.4);
+    transform: translateY(-2px);
+}
+
+.control-btn {
+    background: linear-gradient(135deg, var(--verde-padel), var(--verde-oscuro));
+    border: none;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 20px rgba(0, 196, 124, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    position: relative;
+    z-index: 10;
+    font-weight: 600;
+}
+
+.control-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, transparent 0%, rgba(255, 255, 255, 0.1) 50%, transparent 100%);
+    border-radius: 10px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.control-btn:hover {
+    background: linear-gradient(135deg, var(--verde-oscuro), var(--verde-padel));
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 15px 40px rgba(0, 196, 124, 0.6),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.control-btn:hover::before {
+    opacity: 1;
+}
+
+.control-btn:active {
+    transform: translateY(-1px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(0, 196, 124, 0.5);
+}
+
+.control-btn:disabled {
+    background: linear-gradient(135deg, #AFAFAF, #999);
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    opacity: 0.6;
+}
+
+.play-pause-btn {
+    width: 55px;
+    height: 55px;
+    font-size: 20px;
+    border-radius: 50%;
+}
+
+.step-counter {
+    color: #00C47C;
+    font-weight: bold;
+    font-size: 0.95rem;
+    min-width: 70px;
+    text-align: center;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.tutorial-mobile-frame {
+    width: 260px;
+    height: 520px;
+    background: linear-gradient(145deg, #2c2c2e, #1c1c1e);
+    border-radius: 28px;
+    padding: 18px;
+    box-shadow: 
+        0 18px 50px rgba(0, 0, 0, 0.6),
+        0 0 0 1px rgba(255, 255, 255, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2),
+        0 0 30px rgba(0, 196, 124, 0.3);
+    margin: 0 auto;
+    position: relative;
+    border: 2px solid rgba(0, 196, 124, 0.4);
+    transition: all 0.3s ease;
+    transform: rotateY(-2deg) rotateX(2deg);
+    animation: fadeInUp 1s ease-out 0.4s both;
+}
+
+.tutorial-mobile-frame:hover {
+    transform: rotateY(0deg) rotateX(0deg) scale(1.02);
+    box-shadow: 
+        0 25px 60px rgba(0, 0, 0, 0.7),
+        0 0 0 1px rgba(255, 255, 255, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        0 0 40px rgba(0, 196, 124, 0.5);
+    border-color: var(--verde-padel);
+}
+
+.tutorial-mobile-screen {
+    width: 100%;
+    height: 100%;
+    background: #000;
+    border-radius: 25px;
+    overflow: hidden;
+    position: relative;
+}
+
+.tutorial-step {
+    width: 100%;
+    height: 100%;
+    display: none;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.tutorial-step img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 20px;
+    display: block;
+}
+
+.tutorial-step.active {
+    display: block;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.98); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.tutorial-home-button {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+    height: 10px;
+    background: #888;
+    border-radius: 5px;
+}
+
+.tutorial-explanation {
+    color: var(--blanco-suave);
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(28, 28, 30, 0.9), rgba(0, 196, 124, 0.08));
+    border-radius: 15px;
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(0, 196, 124, 0.4);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4),
+                0 0 25px rgba(0, 196, 124, 0.15);
+    position: relative;
+    overflow: hidden;
+    width: calc(100% + 100px);
+    text-align: left;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    animation: fadeInUp 1s ease-out 0.8s both;
+}
+
+.tutorial-explanation:hover {
+    border-color: rgba(0, 196, 124, 0.6);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5),
+                0 0 35px rgba(0, 196, 124, 0.25);
+    transform: translateY(-3px);
+}
+
+.tutorial-explanation::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--verde-padel), var(--oro), var(--verde-padel));
+    border-radius: 15px 15px 0 0;
+    box-shadow: 0 2px 10px rgba(0, 196, 124, 0.5);
+}
+
+.tutorial-explanation::after {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: -1px;
+    right: -1px;
+    bottom: -1px;
+    background: linear-gradient(45deg, transparent, rgba(0, 196, 124, 0.1), transparent);
+    border-radius: 16px;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.tutorial-explanation:hover::after {
+    opacity: 1;
+}
+
+.tutorial-explanation h2 {
+    color: var(--verde-padel);
+    font-size: 1.6rem;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-shadow: 0 2px 8px rgba(0, 196, 124, 0.3);
+}
+
+.step-number {
+    background: linear-gradient(135deg, var(--verde-padel), var(--verde-oscuro));
+    color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 0 4px 15px rgba(0, 196, 124, 0.4);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    flex-shrink: 0;
+}
+
+.tutorial-explanation p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 18px;
+    color: var(--blanco-suave);
+}
+
+.tutorial-explanation ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.tutorial-explanation li {
+    padding: 12px 0 12px 40px;
+    border-left: 4px solid var(--verde-padel);
+    margin-bottom: 12px;
+    color: var(--blanco-suave);
+    background: rgba(0, 196, 124, 0.05);
+    border-radius: 0 8px 8px 0;
+    position: relative;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.tutorial-explanation li::before {
+    content: '✓';
+    position: absolute;
+    left: -2px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--verde-padel);
+    color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: var(--verde-padel);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+    z-index: 1000;
+}
+
+.back-btn:hover {
+    background: var(--verde-oscuro);
+}
+
+.language-selector {
+    position: fixed !important;
+    top: 20px !important;
+    right: 20px !important;
+    display: flex !important;
+    gap: 10px !important;
+    z-index: 9999 !important;
+    background: rgba(255, 0, 0, 0.2) !important;
+    padding: 5px !important;
+    border-radius: 5px !important;
+}
+
+/* CSS específico para Step 8 - Planes de suscripción */
+
+/* Mejoras para la notificación */
+.notification-banner {
+    background: linear-gradient(135deg, rgba(0, 196, 124, 0.15), rgba(0, 196, 124, 0.08));
+    border: 1px solid rgba(0, 196, 124, 0.3);
+    border-radius: 12px;
+    padding: 14px;
+    margin: 10px 0;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 16px rgba(0, 196, 124, 0.1);
+}
+
+.notification-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--verde-padel);
+    margin-bottom: 4px;
+    text-shadow: 0 0 8px rgba(0, 196, 124, 0.3);
+}
+
+.notification-subtitle {
+    font-size: 9px;
+    color: var(--gris-claro);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    opacity: 0.9;
+}
+
+/* Grid de planes mejorado */
+.plans-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    flex-grow: 1;
+    margin: 10px 0;
+}
+
+/* Tarjetas de planes */
+.plan-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    font-size: 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid transparent;
+}
+
+.plan-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* Plan FREE */
+.free-plan {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    color: #495057;
+    border-color: rgba(108, 117, 125, 0.2);
+}
+
+.free-plan .plan-header {
+    text-align: center;
+    margin-bottom: 12px;
+    padding: 12px;
+}
+
+.free-plan .plan-icon {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, #6c757d, #5a6268);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+    margin: 0 auto 6px;
+    box-shadow: 0 3px 12px rgba(108, 117, 125, 0.3);
+}
+
+.free-plan .plan-name {
+    font-weight: 800;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #495057;
+}
+
+/* Plan PRO */
+.pro-plan {
+    background: linear-gradient(135deg, #343a40, #495057);
+    color: white;
+    border-color: rgba(0, 196, 124, 0.4);
+    box-shadow: 0 8px 32px rgba(0, 196, 124, 0.2);
+}
+
+.pro-plan .plan-header {
+    text-align: center;
+    margin-bottom: 12px;
+    padding: 12px;
+}
+
+.pro-plan .pro-icon {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, var(--verde-padel), var(--verde-oscuro));
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+    margin: 0 auto 6px;
+    box-shadow: 0 4px 16px rgba(0, 196, 124, 0.4);
+    animation: pulse-gentle 2s infinite;
+}
+
+.pro-plan .pro-name {
+    font-weight: 800;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--verde-padel);
+    text-shadow: 0 0 8px rgba(0, 196, 124, 0.5);
+}
+
+/* Badge PRO */
+.pro-badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    width: 28px;
+    height: 28px;
+    background: linear-gradient(135deg, #ffc107, #ff8c00);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 7px;
+    font-weight: 800;
+    color: white;
+    transform: rotate(15deg);
+    box-shadow: 0 3px 12px rgba(255, 193, 7, 0.5);
+    animation: shimmer 2s infinite;
+    z-index: 1;
+}
+
+/* Lista de características */
+.features-list {
+    flex-grow: 1;
+    padding: 0 12px;
+    max-height: none;
+    overflow: visible;
+}
+
+.pro-features {
+    max-height: 120px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--verde-padel) transparent;
+}
+
+.pro-features::-webkit-scrollbar {
+    width: 3px;
+}
+
+.pro-features::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+}
+
+.pro-features::-webkit-scrollbar-thumb {
+    background: var(--verde-padel);
+    border-radius: 3px;
+}
+
+.advantage-item {
+    margin: 4px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 7px;
+    line-height: 1.3;
+    transition: all 0.2s ease;
+}
+
+.advantage-item:hover {
+    transform: translateX(2px);
+}
+
+.advantage-icon {
+    width: 6px;
+    height: 6px;
+    background: #28a745;
+    border-radius: 50%;
+    flex-shrink: 0;
+    box-shadow: 0 0 4px rgba(40, 167, 69, 0.5);
+}
+
+.pro-advantage {
+    background: var(--verde-padel);
+    box-shadow: 0 0 6px rgba(0, 196, 124, 0.6);
+    animation: pulse 2s infinite;
+}
+
+/* Precios */
+.plan-price {
+    text-align: center;
+    margin-top: 8px;
+    padding: 8px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+}
+
+.free-price {
+    background: linear-gradient(135deg, #28a745, #20c997);
+    color: white;
+}
+
+.pro-price {
+    background: linear-gradient(135deg, var(--verde-padel), var(--verde-oscuro));
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.pro-price::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    animation: shimmer 3s infinite;
+}
+
+.price-amount {
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 2px;
+    text-shadow: 0 0 8px rgba(0, 196, 124, 0.5);
+}
+
+.price-trial {
+    font-size: 6px;
+    opacity: 0.9;
+    font-weight: 500;
+}
+
+/* Logo del header mobile */
+.mobile-logo {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, var(--verde-padel), var(--verde-oscuro));
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: white;
+    box-shadow: 0 4px 16px rgba(0, 196, 124, 0.3);
+    animation: pulse-gentle 3s infinite;
+}
+
+.mobile-header {
+    padding: 8px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Animaciones específicas para el step 8 */
+@keyframes shimmer-pro {
+    0% { 
+        background-position: -200% center; 
+        opacity: 0.8;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% { 
+        background-position: 200% center; 
+        opacity: 0.8;
+    }
+}
+
+.pro-plan {
+    background: linear-gradient(135deg, #343a40, #495057, #343a40);
+    background-size: 200% 200%;
+    animation: shimmer-pro 4s ease-in-out infinite;
+}
+
+/* Mejoras responsive para móvil */
+@media (max-width: 480px) {
+    .plans-grid {
+        gap: 8px;
+    }
+    
+    .plan-card {
+        font-size: 7px;
+    }
+    
+    .advantage-item {
+        font-size: 6px;
+    }
+    
+    .pro-features {
+        max-height: 100px;
+    }
+}
+
+.lang-btn {
+    background: #ff0000 !important;
+    color: white !important;
+    border: 3px solid #ffff00 !important;
+    padding: 15px 20px !important;
+    border-radius: 8px !important;
+    cursor: pointer !important;
+    font-size: 18px !important;
+    font-weight: bold !important;
+    min-width: 60px !important;
+    text-align: center !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.lang-btn:hover {
+    background: #00ff00 !important;
+    color: black !important;
+}
+
+.lang-btn.active {
+    background: #0000ff !important;
+    color: white !important;
+}
+
+.progress-bar {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    margin: 12px 0;
+    overflow: hidden;
+    position: relative;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.progress-bar::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    animation: shimmer 2s infinite;
+}
+
+.progress-fill {
+    height: 6px;
+    background: linear-gradient(90deg, var(--verde-padel), var(--oro), var(--verde-padel));
+    border-radius: 8px;
+    transition: width 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    box-shadow: 0 0 10px rgba(0, 196, 124, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    animation: glowPulse 2s ease-in-out infinite;
+}
+
+/* Estilos mejorados para elementos de los pasos del tutorial */
+.tutorial-step {
+    transition: all 0.3s ease;
+}
+
+.tutorial-step.active {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Botones estilo PadelTech dentro de los pasos */
+.padeltech-btn {
+    background: linear-gradient(135deg, var(--verde-padel), var(--verde-oscuro));
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(0, 196, 124, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.padeltech-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.padeltech-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 12px 30px rgba(0, 196, 124, 0.6),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.padeltech-btn:hover::before {
+    left: 100%;
+}
+
+/* Cards estilo PadelTech */
+.padeltech-card {
+    background: linear-gradient(135deg, rgba(28, 28, 30, 0.9), rgba(0, 196, 124, 0.05));
+    border-radius: 12px;
+    padding: 16px;
+    border: 1px solid rgba(0, 196, 124, 0.3);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3),
+                0 0 15px rgba(0, 196, 124, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.padeltech-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--verde-padel), var(--oro), var(--verde-padel));
+}
+
+.padeltech-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(0, 196, 124, 0.5);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4),
+                0 0 25px rgba(0, 196, 124, 0.2);
+}
+
+/* Avatares mejorados */
+.padeltech-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.padeltech-avatar:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+/* Indicadores de estado */
+.status-indicator {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.status-indicator.success {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+    color: white;
+}
+
+.status-indicator.pending {
+    background: linear-gradient(135deg, #6c757d, #495057);
+    color: white;
+}
+
+.status-indicator:hover {
+    transform: scale(1.15);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Texto con gradiente */
+.gradient-text {
+    background: linear-gradient(45deg, var(--verde-padel), var(--oro));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 700;
+}
+
+/* === COMPONENTES EXACTOS DE INDEX.HTML === */
+
+/* Stat Cards - Tarjetas de Estadísticas */
+.stat-card {
+    background: var(--gris-grafito);
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    border: 1px solid rgba(0, 196, 124, 0.2);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    margin: 1rem 0;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--verde-padel), var(--verde-oscuro));
+}
+
+.stat-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 196, 124, 0.2);
+    border-color: var(--verde-padel);
+}
+
+.stat-card h3 {
+    font-size: 2.5rem;
+    color: var(--verde-padel);
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 20px rgba(0, 196, 124, 0.4);
+}
+
+.stat-card p {
+    color: var(--gris-claro);
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Phase Cards - Tarjetas de Fases */
+.phase-card {
+    background: var(--gris-grafito);
+    border-radius: 20px;
+    padding: 2.5rem;
+    margin: 2rem 0;
+    border: 1px solid rgba(0, 196, 124, 0.2);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.phase-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: var(--verde-padel);
+}
+
+.phase-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 196, 124, 0.2);
+    border-color: var(--verde-padel);
+}
+
+.phase-card h3 {
+    color: var(--verde-padel);
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    margin-left: 1rem;
+}
+
+.phase-card p {
+    color: var(--blanco-suave);
+    line-height: 1.8;
+    margin-left: 1rem;
+}
+
+/* Opportunity Items - Elementos de Oportunidad */
+.opportunity-item {
+    background: var(--gris-grafito);
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid rgba(0, 196, 124, 0.2);
+    transition: all 0.3s ease;
+    margin: 1rem 0;
+}
+
+.opportunity-item:hover {
+    transform: translateY(-5px);
+    border-color: var(--verde-padel);
+    box-shadow: 0 15px 30px rgba(0, 196, 124, 0.2);
+}
+
+.opportunity-item h4 {
+    color: var(--verde-padel);
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.opportunity-item p {
+    color: var(--gris-claro);
+    line-height: 1.6;
+}
+
+/* Advantage Items - Elementos de Ventaja */
+.advantage-item {
+    background: var(--negro-azulado);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    border: 1px solid rgba(0, 196, 124, 0.2);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    margin: 1rem 0;
+}
+
+.advantage-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--verde-padel);
+}
+
+.advantage-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 196, 124, 0.2);
+    border-color: var(--verde-padel);
+}
+
+.advantage-item h4 {
+    color: var(--verde-padel);
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.advantage-item p {
+    color: var(--blanco-suave);
+    line-height: 1.6;
+}
+
+/* Metric Cards - Tarjetas de Métricas */
+.metric-card {
+    background: rgba(28, 28, 30, 0.9);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    border: 1px solid rgba(0, 196, 124, 0.2);
+    transition: all 0.3s ease;
+    margin: 1rem 0;
+}
+
+.metric-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 35px rgba(0, 196, 124, 0.2);
+    border-color: var(--verde-padel);
+}
+
+.metric-card h4 {
+    color: var(--verde-padel);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.metric-card p {
+    color: var(--gris-claro);
+    font-size: 0.9rem;
+}
+
+/* Highlight Cards - Tarjetas Destacadas */
+.highlight-card {
+    background: linear-gradient(135deg, var(--verde-padel), var(--verde-oscuro));
+    color: var(--blanco-suave);
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    margin: 2rem 0;
+    box-shadow: 0 10px 30px rgba(0, 196, 124, 0.3);
+}
+
+.highlight-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px rgba(0, 196, 124, 0.25);
+}
+
+.highlight-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Task Items - Elementos de Tareas */
+.task-item {
+    background: rgba(28, 28, 30, 0.8);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border-left: 4px solid var(--verde-padel);
+    margin: 1rem 0;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 196, 124, 0.2);
+}
+
+.task-item:hover {
+    border-color: var(--verde-padel);
+    transform: translateX(8px);
+    background: linear-gradient(135deg, rgba(0, 196, 124, 0.2), rgba(255, 255, 255, 0.1));
+    box-shadow: 0 5px 20px rgba(0, 196, 124, 0.3);
+}
+
+.task-item h4 {
+    color: var(--verde-padel);
+    margin-bottom: 0.5rem;
+}
+
+.task-item p {
+    color: var(--blanco-suave);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* Features List - Lista de Características */
+.features-list {
+    background: var(--gris-grafito);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    margin: 2rem 0;
+    border: 1px solid rgba(0, 196, 124, 0.2);
+}
+
+.features-list li {
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(175, 175, 175, 0.2);
+    font-size: 1.1rem;
+    position: relative;
+    padding-left: 30px;
+    color: var(--blanco-suave);
+    transition: all 0.3s ease;
+}
+
+.features-list li:last-child {
+    border-bottom: none;
+}
+
+.features-list li::before {
+    content: '✓';
+    color: var(--verde-padel);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 15px;
+    text-shadow: 0 0 5px rgba(0, 196, 124, 0.5);
+}
+
+.features-list li:hover {
+    border-left-color: var(--oro);
+    transform: translateX(5px);
+    color: var(--verde-padel);
+}
+
+/* Product Title - Título de Producto */
+.product-title {
+    background: linear-gradient(135deg, var(--verde-padel), var(--verde-oscuro));
+    color: var(--blanco-suave);
+    padding: 30px;
+    border-radius: 15px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-align: center;
+    margin: 2rem 0;
+    box-shadow: 0 10px 30px rgba(0, 196, 124, 0.3);
+    border: 1px solid rgba(0, 196, 124, 0.3);
+}
+
+/* Summary Cards - Tarjetas de Resumen */
+.summary-card {
+    background: var(--gris-grafito);
+    border-radius: 20px;
+    padding: 2rem;
+    border: 1px solid rgba(0, 196, 124, 0.3);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    margin: 2rem 0;
+}
+
+.summary-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent, rgba(0, 196, 124, 0.05), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.summary-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 60px rgba(0, 196, 124, 0.4);
+    border-color: var(--verde-padel);
+}
+
+.summary-card:hover::before {
+    opacity: 1;
+}
+
+/* === GRIDS Y LAYOUTS DE INDEX.HTML === */
+
+/* Grids principales */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.opportunity-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+/* Layout para pasos móviles */
+.mobile-step-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 100%;
+    padding: 1rem;
+    position: relative;
+}
+
+.mobile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    position: relative;
+    z-index: 2;
+}
+
+.mobile-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    position: relative;
+    z-index: 2;
+}
+
+.mobile-footer {
+    margin-top: auto;
+    padding: 0.5rem 0;
+    position: relative;
+    z-index: 2;
+}
+
+/* === COMPONENTES GRÁFICOS ANIMADOS === */
+
+/* Circular Progress */
+.circular-progress {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto;
+}
+
+.circular-progress svg {
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+}
+
+.circular-progress .progress-circle {
+    fill: none;
+    stroke: var(--verde-padel);
+    stroke-width: 6;
+    stroke-linecap: round;
+    stroke-dasharray: 0 251;
+    transition: stroke-dasharray 2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    filter: drop-shadow(0 0 8px rgba(0, 196, 124, 0.5));
+}
+
+.circular-progress .percentage {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.2rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--verde-padel), var(--oro));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Progress Container */
+.progress-container {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 25px;
+    padding: 2px;
+    margin: 0.5rem 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.progress-bar-animated {
+    height: 12px;
+    background: linear-gradient(90deg, var(--verde-padel), var(--verde-oscuro));
+    border-radius: 20px;
+    width: 0%;
+    transition: width 2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    box-shadow: 0 0 15px rgba(0, 196, 124, 0.4);
+}
+
+.progress-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.3rem;
+    font-size: 0.8rem;
+    color: var(--blanco-suave);
+}
+
+/* Bar Chart Móvil */
+.bar-chart-mobile {
+    display: flex;
+    align-items: end;
+    justify-content: space-around;
+    height: 80px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 1rem 0;
+    border: 1px solid rgba(0, 196, 124, 0.2);
+}
+
+.bar-mobile {
+    width: 20px;
+    background: linear-gradient(180deg, var(--verde-padel), var(--verde-oscuro));
+    border-radius: 2px 2px 0 0;
+    min-height: 8px;
+    transition: height 2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    box-shadow: 0 0 10px rgba(0, 196, 124, 0.3);
+}
+
+/* Animated Counter Mobile */
+.counter-mobile {
+    text-align: center;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    border: 1px solid rgba(0, 196, 124, 0.3);
+    margin: 0.5rem 0;
+}
+
+.animated-counter-mobile {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--verde-padel);
+    text-shadow: 0 0 15px rgba(0, 196, 124, 0.4);
+    transition: all 0.3s ease;
+}
+
+.counter-mobile p {
+    color: var(--gris-claro);
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+/* === EFECTOS ESPECÍFICOS PARA MÓVIL === */
+
+/* User Avatar Mejorado */
+.user-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6c757d, #495057);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+    border: 2px solid rgba(0, 196, 124, 0.3);
+}
+
+.user-avatar:hover {
+    transform: scale(1.1);
+    border-color: var(--verde-padel);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3),
+                0 0 15px rgba(0, 196, 124, 0.5);
+}
+
+/* Action Button Mejorado */
+.action-button {
+    background: linear-gradient(135deg, var(--verde-padel), var(--verde-oscuro));
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 196, 124, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.action-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.action-button:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 196, 124, 0.6),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.action-button:hover::before {
+    left: 100%;
+}
+
+/* Status Badge */
+.status-badge {
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.status-badge.success {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+    color: white;
+    box-shadow: 0 2px 8px rgba(40, 167, 69, 0.3);
+}
+
+.status-badge.pending {
+    background: linear-gradient(135deg, #6c757d, #495057);
+    color: white;
+    box-shadow: 0 2px 8px rgba(108, 117, 125, 0.3);
+}
+
+.status-badge.warning {
+    background: linear-gradient(135deg, #ffc107, #e0a800);
+    color: #212529;
+    box-shadow: 0 2px 8px rgba(255, 193, 7, 0.3);
+}
+
+/* Mini Chart */
+.mini-chart {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 8px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    border: 1px solid rgba(0, 196, 124, 0.2);
+}
+
+.mini-bar {
+    width: 3px;
+    background: var(--verde-padel);
+    border-radius: 1px;
+    transition: height 1s ease;
+    box-shadow: 0 0 5px rgba(0, 196, 124, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .tutorial-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 0 15px;
+    }
+    
+    .mobile-tutorial {
+        transform: translateX(0);
+    }
+    
+    .tutorial-explanation {
+        width: 100%;
+    }
+    
+    .tutorial-mobile-frame {
+        width: 240px;
+        height: 480px;
+        padding: 15px;
+    }
+    
+    .tutorial-header h1 {
+        font-size: 2.2rem;
+    }
+    
+    .tutorial-explanation {
+        padding: 15px;
+    }
+    
+    .tutorial-explanation h2 {
+        font-size: 1.2rem;
+    }
+    
+    .tutorial-explanation p {
+        font-size: 0.8rem;
+    }
+    
+    .tutorial-explanation li {
+        font-size: 0.75rem;
+        padding: 6px 0 6px 25px;
+    }
+    
+    .tutorial-controls {
+        padding: 10px;
+        gap: 10px;
+        margin-top: -10px;
+    }
+    
+    .control-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 14px;
+    }
+    
+    .play-pause-btn {
+        width: 48px;
+        height: 48px;
+        font-size: 18px;
+    }
+    
+    .step-counter {
+        font-size: 0.8rem;
+        min-width: 60px;
+    }
+    
+    .language-selector {
+        top: 15px;
+        right: 15px;
+        gap: 6px;
+    }
+    
+    .lang-btn {
+        padding: 8px 12px;
+        font-size: 14px;
+        min-width: 40px;
+    }
+}
